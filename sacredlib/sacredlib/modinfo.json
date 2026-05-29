@@ -1,0 +1,13 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "sacredlib",
+    "name": "sacredlib",
+    "authors": [
+        "theholyghosst"
+    ],
+    "description": "To be added",
+    "version": "1.0.0",
+    "dependencies": {
+    }
+}

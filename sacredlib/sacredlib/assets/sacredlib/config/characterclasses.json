@@ -1,0 +1,29 @@
+[
+  {
+    "code": "forester",
+    "enabled": true,
+    "traits": [ "lumberjack", "treewhisperer", "whittler" ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-survivor"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-survivor"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-survivor"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-survivor"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-hand-survivor"
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "code": "lumberjack",
+    "type": "positive",
+    "attributes": {
+      "choppingSpeedMultiplier": 2
+    }
+  },
+  {
+    "code": "treewhisperer",
+    "type": "positive",
+    "attributes": {
+      "woodYieldMultiplier": 0.25,
+      "treeseedDropRate": 2,
+      "stickDropRate": 2
+    }
+  },
+  {
+    "code": "whittler",
+    "type": "positive",
+    "attributes": {}
+  }
+]

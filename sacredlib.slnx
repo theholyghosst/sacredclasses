@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="sacredlib/sacredlib/sacredlib.csproj" />
+  <Project Path="sacredlib/ZZCakeBuild/CakeBuild.csproj" />
+</Solution>

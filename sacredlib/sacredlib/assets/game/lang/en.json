@@ -1,0 +1,20 @@
+{
+  "characterclass-forester": "Forester",
+  "characterdesc-forester": "Foresters are at home in the woods, and know how to get the most out of trees. They can be found chopping down trees, or whittling wood into useful items. They are also known to be quite friendly, and will often help out other travelers they meet in the forest.",
+
+
+  "trait-lumberjack": "<font color=\"#00A822\">• Lumberjack </font>",
+  "trait-treewhisperer": "<font color=\"#00A822\">• Tree Whisperer </font>",
+  "trait-whittler": "<font color=\"#00A822\">• Whittler </font>",
+
+
+  "traitname-lumberjack": "Lumberjack",
+  "traitname-treewhisperer": "Tree Whisperer",
+  "traitname-whittler": "Whittler",
+
+
+  "charattribute-treeChopSpeedMul-0.5": "+50% Tree Chop Speed",
+  "charattribute-woodYieldMultiplier-0.25": "+25% chance for an extra log",
+  "charattribute-treeseedDropRate-2": "Double tree seed drop rates",
+  "charattribute-stickDropRate-2": "Double chance to get sticks from branches"
+}

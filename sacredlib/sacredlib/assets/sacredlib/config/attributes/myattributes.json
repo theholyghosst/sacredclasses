@@ -1,0 +1,32 @@
+[
+  {
+    "code": "carryWeightMultiplier",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to how much the player can carry"
+  },
+  {
+    "code": "choppingSpeedMultiplier",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to chopping speed"
+  },
+  {
+    "code": "woodYieldMultiplier",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to wood yield when chopping trees"
+  },
+  {
+    "code": "treeseedDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of treeseeds when chopping trees"
+  },
+  {
+    "code": "stickDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of sticks when chopping trees",
+    {}
+]
