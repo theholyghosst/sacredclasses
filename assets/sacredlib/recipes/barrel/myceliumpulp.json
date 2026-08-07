@@ -1,0 +1,22 @@
+{
+  "code": "myceliumpulp",
+  "sealHours": 96,
+  "ingredients": [
+    {
+      "type": "item",
+      "code": "nutritionbase",
+      "litres": 5,
+      "consumeLitres": 5
+    },
+    {
+      "type": "item",
+      "code": "choppedmushroom",
+      "quantity": 2
+    }
+  ],
+  "output": {
+    "type": "item",
+    "code": "myceliumpulp",
+    "stackSize": 1
+  }
+}

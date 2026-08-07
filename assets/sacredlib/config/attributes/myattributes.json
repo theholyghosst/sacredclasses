@@ -1,0 +1,134 @@
+[
+  {
+    "code": "sacredlib:woodDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to wood yield when chopping trees"
+  },
+  {
+    "code": "sacredlib:treeseedDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of treeseeds when chopping trees"
+  },
+  {
+    "code": "sacredlib:stickDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of sticks when chopping trees"
+  },
+  {
+    "code": "ats:wood|axe-?-harvestSpeed",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the harvest speed of axes when chopping trees"
+  },
+  {
+    "code": "meleeWeaponsDamage",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "How much damage the player does with melee weapons"
+  },
+  {
+    "code": "animalSeekingRange",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the range at which animals will seek the player"
+  },
+  {
+    "code": "walkingSpeed",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the player's walking speed"
+  },
+  {
+    "code": "sacredlib:clayDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to clay drop rates when digging in dirt with a shovel"
+  },
+  {
+    "code": "ats:handclayformingspeed",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the speed of hand-forming clay into pots and bricks"
+  },
+  {
+    "code": "rangedWeaponsAcc",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the accuracy of ranged weapons"
+  },
+  {
+    "code": "rangedWeaponsDamage",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the accuracy of ranged weapons"
+  },
+  {
+    "code": "ats:healitemusetime",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the time it takes to use healing items like bandages and salves"
+  }, 
+  {
+    "code": "forageDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of foraged items like berries and mushrooms"
+  },
+  {
+    "code": "sacredlib:produceDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of produce items like fruits and vegetables when harvesting crops"
+  },
+  {
+    "code": "wildCropDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of produce items like fruits and vegetables when harvesting wild crops"
+  },
+  {
+    "code": "sacredlib:fruittreeDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of fruit from trees"
+  },
+  {
+    "code": "ats:handsmithingspeed",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the speed of hand smithing items like tools and armor"
+  },
+  {
+    "code": "ats:bitrecoveryrate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the rate of recovering bits from work items"
+  },
+  {
+    "code": "ats:temperingpowerlossrate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the rate of tempering power lost during smithing"
+  },
+  {
+    "code": "ats:quenchshatterrate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the rate of shattering when quenching items during smithing"
+  },
+  {
+    "code": "sacredlib:oreDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of ores when mining stone"
+  },
+  {
+    "code": "sacredlib:stoneDropRate",
+    "type": "float",
+    "defaultValue": 1.0,
+    "description": "Multiplier applied to the drop rate of ores when mining stone"
+  }
+]

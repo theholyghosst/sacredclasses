@@ -1,0 +1,79 @@
+{
+	"editor": {
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"libertycap": [8,8],
+		"bluemeanie": [8,8],
+		"foolsconecap": [8,8]
+	},
+	"textures": {
+		"foolsconecap": "sacredlib:item/mushroom/dried/foolsconecap/foolsconecap"
+	},
+	"elements": [
+		{
+			"name": "origin",
+			"from": [ 8.0, 0.0, 8.0 ],
+			"to": [ 8.0, 0.0, 8.0 ],
+			"rotationOrigin": [ 8.0, 0.0, 8.0 ],
+			"faces": {
+			},
+			"children": [
+				{
+					"name": "stem",
+					"from": [ -0.5, 0.0, -0.4 ],
+					"to": [ 0.5, 4.0, 0.6 ],
+					"faces": {
+						"north": { "texture": "#foolsconecap", "uv": [ 0.0, 4.0, 1.0, 8.0 ] },
+						"east": { "texture": "#foolsconecap", "uv": [ 0.5, 4.0, 1.5, 8.0 ] },
+						"south": { "texture": "#foolsconecap", "uv": [ 1.0, 4.0, 2.0, 8.0 ] },
+						"west": { "texture": "#foolsconecap", "uv": [ 1.0, 4.0, 2.0, 8.0 ] },
+						"down": { "texture": "#foolsconecap", "uv": [ 1.0, 7.0, 2.0, 8.0 ] }
+					},
+					"children": [
+						{
+							"name": "cap",
+							"from": [ -1.0, 4.0, -1.0 ],
+							"to": [ 2.0, 5.5, 2.0 ],
+							"rotationOrigin": [ 0.5, 4.0, 0.5 ],
+							"faces": {
+								"north": { "texture": "#foolsconecap", "uv": [ 4.5, 0.0, 7.5, 1.5 ], "rotation": 180 },
+								"east": { "texture": "#foolsconecap", "uv": [ 6.5, 0.5, 8.0, 3.5 ], "rotation": 90 },
+								"south": { "texture": "#foolsconecap", "uv": [ 4.5, 2.5, 7.5, 4.0 ] },
+								"west": { "texture": "#foolsconecap", "uv": [ 4.0, 0.5, 5.5, 3.5 ], "rotation": 270 },
+								"up": { "texture": "#foolsconecap", "uv": [ 4.5, 0.5, 7.5, 3.5 ] },
+								"down": { "texture": "#foolsconecap", "uv": [ 4.5, 4.5, 7.5, 7.5 ] }
+							},
+							"children": [
+								{
+									"name": "tip",
+									"from": [ 0.5, 1.5, 0.5 ],
+									"to": [ 2.5, 2.5, 2.5 ],
+									"rotationOrigin": [ 1.5, 1.5, 1.5 ],
+									"faces": {
+										"north": { "texture": "#foolsconecap", "uv": [ 5.0, 2.5, 7.0, 3.5 ] },
+										"east": { "texture": "#foolsconecap", "uv": [ 6.5, 1.0, 7.5, 3.0 ], "rotation": 90 },
+										"south": { "texture": "#foolsconecap", "uv": [ 5.0, 0.5, 7.0, 1.5 ] },
+										"west": { "texture": "#foolsconecap", "uv": [ 6.5, 1.0, 7.5, 3.0 ], "rotation": 90 },
+										"up": { "texture": "#foolsconecap", "uv": [ 5.0, 1.0, 7.0, 3.0 ] }
+									}
+								}
+							]
+						},
+						{
+							"name": "veil",
+							"from": [ -0.2, 2.0, -0.2 ],
+							"to": [ 1.2, 2.0, 1.2 ],
+							"rotationOrigin": [ 0.0, 2.0, 0.0 ],
+							"faces": {
+								"up": { "texture": "#foolsconecap", "uv": [ 2.5, 1.0, 3.5, 2.0 ] }
+							}
+						}
+					]
+				}
+			]
+		}
+	]}

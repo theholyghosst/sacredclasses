@@ -3,20 +3,289 @@
     "code": "lumberjack",
     "type": "positive",
     "attributes": {
-      "choppingSpeedMultiplier": 2
+      "ats:wood|axe-?-harvestSpeed": 2.2,
+      "ats:axe-?-meleeDamageMult": 0.75,
+      "ats:axe-?-reduceDurabilityLoss": 0.7,
+      "sacredlib:charcoalDropRate": 1.2
     }
   },
   {
     "code": "treewhisperer",
     "type": "positive",
     "attributes": {
-      "woodYieldMultiplier": 0.25,
-      "treeseedDropRate": 2,
-      "stickDropRate": 2
+      "sacredlib:woodDropRate": 0.75,
+      "sacredlib:treeseedDropRate": 10,
+      "sacredlib:stickDropRate": 3
     }
   },
   {
-    "code": "whittler",
+    "code": "carpenter",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "heavyfooted",
+    "type": "negative",
+    "attributes": {
+      "animalSeekingRange": 0.5,
+      "walkingSpeed": -0.1
+    }
+  },
+  {
+    "code": "technician",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "siltseeker",
+    "type": "positive",
+    "attributes": {
+      "sacredlib:clayDropRate": 1.5,
+      "ats:handclayformingspeed": 2,
+      "sacredlib:peatDropRate": 1.5
+    }
+  },
+  {
+    "code": "mason",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "interiordesigner",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "agoraphobic",
+    "type": "negative",
+    "attributes": {
+      "rangedWeaponsAcc": -0.2,
+      "rangedWeaponsDamage": -0.5
+    }
+  },
+  {
+    "code": "townie",
+    "type": "positive",
+    "attributes": {
+      "sacredlib:onTheRoad": 0.1
+    }
+  },
+  {
+    "code": "potter",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "naturalist",
+    "type": "positive",
+    "attributes": {
+      "forageDropRate": 2,
+      "animalDetectionRange": -0.8
+    }
+  },
+  {
+    "code": "alchemist",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "propagator",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "medic",
+    "type": "positive",
+    "attributes": {
+      "ats:healitemusetime": -0.7
+    }
+  },
+  {
+    "code": "blacksmith",
+    "type": "positive",
+    "attributes": {
+      "ats:handsmithingspeed": 2,
+      "ats:bitrecoveryrate": 2,
+      "ats:hammer-?-reduceDurabilityLoss": 0.7,
+      "sacredlib:charcoalDropRate": 2
+    }
+  },
+  {
+    "code": "mastercraftsman",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "armourer",
+    "type": "positive",
+    "attributes": {
+      "armorDurabilityLoss": -0.25,
+      "armorWalkSpeedAffectedness": -0.5,
+      "ats:hammer-?-meleeDamageMult": 0.75,
+      "ats:temperingpowerlossrate": 0.1,
+      "ats:quenchshatterrate": 0.01
+    }
+  },
+  {
+    "code": "engineer",
+    "type": "positive",
+    "attributes": {
+      "rustyGearDropRate": 2,
+      "mechanicalsDamage": 3
+    }
+  },
+  {
+    "code": "mechanic",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "caveexplorer",
+    "type": "positive",
+    "attributes": {
+      "ats:cavevisionstrength": 1.2,
+      "ats:pickaxe-?-reduceDurabilityLoss": 0.7
+    }
+  },
+  {
+    "code": "stonespeaker",
+    "type": "positive",
+    "attributes": {
+      "sacredlib:oreDropRate": 3,
+      "miningSpeedMul": 2.2,
+      "sacredlib:stoneDropRate": 3
+    }
+  },
+  {
+    "code": "earthsinger",
+    "type": "positive",
+    "attributes": {
+      "sacredlib:produceDropRate": 2.2,
+      "ats:hoe-?-reduceDurabilityLoss": 0.7,
+      "ats:scythe-?-reduceDurabilityLoss": 0.7
+    }
+  },
+  {
+    "code": "rancher",
+    "type": "positive",
+    "attributes": {
+      "animalHarvestingTime": -0.5,
+      "animalLootDropRate": 0.5
+    }
+  },
+  {
+    "code": "butcher",
+    "type": "positive",
+    "attributes": {
+      "animalHarvestingTime": -1,
+      "animalLootDropRate": 1
+    }
+  },
+  {
+    "code": "ranger",
+    "type": "positive",
+    "attributes": {
+      "ats:bow-?-rangedDamageMult": 0.75,
+      "ats:bow-?-reduceDurabilityLoss": 0.7,
+      "animalDetectionRange": -0.8
+    }
+  },
+  {
+    "code": "wildernessexplorer",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "welladjusted",
+    "type": "positive",
+    "attributes": {
+      "armorWalkSpeedAffectedness": -0.25,
+      "armorDurabilityLoss": -0.1
+    }
+  },
+  {
+    "code": "lactoseenthusiast",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "insane",
+    "type": "positive",
+    "attributes": {
+      "ats:temporalstabilitydamagereceived": -0.8
+    }
+  },
+  {
+    "code": "nudist",
+    "type": "negative",
+    "attributes": {
+      "armorWalkSpeedAffectedness": 1,
+      "armorDurabilityLoss": 4
+    }
+  },
+  {
+    "code": "culinary",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "armymedic",
+    "type": "positive",
+    "attributes": {
+      "ats:healitemusetime": -0.3
+    }
+  },
+  {
+    "code": "bulwark",
+    "type": "positive",
+    "attributes": {
+      "armorWalkSpeedAffectedness": -0.7,
+      "armorDurabilityLoss": -0.5,
+      "maxhealthExtraPoints": 3
+    }
+  },
+  {
+    "code": "strongarmed",
+    "type": "positive",
+    "attributes": {
+      "sacredlib:oreDropRate": 1,
+      "miningSpeedMul": 1,
+      "sacredlib:stoneDropRate": 1,
+      "vesselContentsDropRate": 0.75
+    }
+  },
+  {
+    "code": "heavyhands",
+    "type": "negative",
+    "attributes": {
+      "forageDropRate": -0.15,
+      "wildCropDropRate": -0.2
+    }
+  },
+  {
+    "code": "detonator",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "sacrificial",
+    "type": "positive",
+    "attributes": {
+      "animalHarvestingTime": 0.5,
+      "animalLootDropRate": 1.5
+    }
+  },
+  {
+    "code": "allumette",
+    "type": "positive",
+    "attributes": {
+      "ats:knife-?-reduceDurabilityLoss": 0.75,
+      "ats:aculinaryartillery:cleaver-?-meleeDamageMult": 1,
+      "ats:knife-?-meleeDamageMult": 1
+    }
+  },
+  {
+    "code": "weaver",
     "type": "positive",
     "attributes": {}
   }

@@ -1,0 +1,257 @@
+[
+  {
+    "ingredientPattern": "L,H,L",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "tags": [ "tool-saw" ],
+        "isTool": true
+      },
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-*-ud",
+        "allowedVariants": [
+          "aged",
+          "birch",
+          "oak",
+          "maple",
+          "pine",
+          "acacia",
+          "kapok",
+          "redwood",
+          "larch",
+          "baldcypress",
+          "walnut",
+          "ebony",
+          "purpleheart"
+        ],
+        "name": "wood"
+      }
+    },
+    "width": 3,
+    "height": 1,
+    "recipeGroup": 3,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:plank-{wood}",
+      "quantity": 32
+    }
+  },
+  {
+    "ingredientPattern": "H,L,L",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "tags": [ "tool-saw" ],
+        "isTool": true
+      },
+      "L": {
+        "type": "block",
+        "code": "game:debarkedlog-*-ud",
+        "name": "wood"
+      }
+    },
+    "width": 1,
+    "height": 3,
+    "recipegroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:supportbeam-{wood}",
+      "quantity": 12
+    }
+  },
+  {
+    "ingredientPattern": "ALL",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "tags": [ "tool-axe" ],
+        "isTool": true
+      },
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-*-ud"
+      }
+    },
+    "width": 3,
+    "height": 1,
+    "recipeGroup": 4,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:firewood",
+      "quantity": 12
+    }
+  },
+  {
+    "ingredientPattern": "AW",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "tags": [ "tool-axe" ],
+        "isTool": true
+      },
+      "W": {
+        "type": "item",
+        "code": "game:firewood",
+        "quantity": 2
+      }
+    },
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:stick",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "LLL,LLL,_A_",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "tags": [ "tool-axe" ],
+        "isTool": true
+      },
+      "L": {
+        "type": "block",
+        "code": "game:log-placed-*-ud",
+        "name": "wood"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "game:logquad-placed-{wood}-ud",
+      "quantity": 12
+    }
+  },
+  {
+    "ingredientPattern": "GA\tGG",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "tags": [ "tool-axe" ],
+        "isTool": true
+      },
+      "G": {
+        "type": "block",
+        "code": "game:logquad-placed-*-ud",
+        "name": "wood"
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "output": {
+      "type": "block",
+      "code": "game:logquad-barkedcorner-{wood}-north",
+      "quantity": 6
+    }
+  },
+  {
+    "ingredientPattern": "__G\tA_G\tGGG",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "tags": [ "tool-axe" ],
+        "isTool": true
+      },
+      "G": {
+        "type": "block",
+        "code": "game:logquad-placed-*-ud",
+        "name": "wood"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 1,
+    "output": {
+      "type": "block",
+      "code": "game:logquad-barkedcorner-{wood}-north",
+      "quantity": 10
+    }
+  },
+
+  {
+    "ingredientPattern": "A__\tGGG\tGGG",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "tags": [ "tool-axe" ],
+        "isTool": true
+      },
+      "G": {
+        "type": "block",
+        "code": "game:debarkedlog-*-ud",
+        "name": "wood",
+        "skipVariants": [ "veryaged", "rotten", "veryrotten" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "game:logquad-debarked-{wood}-ud",
+      "quantity": 12
+    }
+  },
+  {
+    "ingredientPattern": "GA\tGG",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "tags": [ "tool-axe" ],
+        "isTool": true
+      },
+      "G": {
+        "type": "block",
+        "code": "game:logquad-debarked-*-ud",
+        "name": "wood"
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "output": {
+      "type": "block",
+      "code": "game:logquad-debarkedcorner-{wood}-north",
+      "quantity": 6
+    }
+  },
+  {
+    "ingredientPattern": "__G\tA_G\tGGG",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "tags": [ "tool-axe" ],
+        "isTool": true
+      },
+      "G": {
+        "type": "block",
+        "code": "game:logquad-debarked-*-ud",
+        "name": "wood"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 1,
+    "output": {
+      "type": "block",
+      "code": "game:logquad-debarkedcorner-{wood}-north",
+      "quantity": 10
+    }
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "ingredientPattern": "PLH,LLS,N__",
+    "requiresTrait": "clothier",
+    "enabled": true,
+    "recipeGroup": 2,
+    "ingredients": {
+      "L": {
+        "type": "item",
+        "code": "game:leather-normal-*",
+        "name": "color",
+        "allowVariants": [ "black", "plain", "gray", "green", "blue", "pink", "purple", "red", "yellow", "white", "orange" ],
+        "quantity": 1
+      },
+      "P": {
+        "type": "item",
+        "code": "game:leather-normal-plain",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-copper",
+        "quantity": 1
+      },
+      "H": {
+        "type": "item",
+        "tags": [ "tool-hammer" ],
+        "isTool": true
+      },
+      "S": {
+        "type": "item",
+        "tags": [ "tool-shears" ],
+        "isTool": true
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "blacksmithgloves-{color}"
+    }
+  }
+]

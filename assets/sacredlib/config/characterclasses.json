@@ -1,0 +1,189 @@
+[
+  {
+    "code": "woodsman",
+    "enabled": true,
+    "traits": [ "whittler", "lumberjack", "treewhisperer", "heavyfooted", "ravenous" ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-neck-acorn-amulet"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-waist-sturdy-leather-belt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-survivor"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-high-leather-boots"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-workmans-gown"
+      }
+    ]
+  },
+  {
+    "code": "craftsman",
+    "enabled": true,
+    "traits": [ "craftsman", "mason", "interiordesigner", "carpenter", "potter", "townie", "claustrophobic", "agoraphobic" ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-neck-flint-amulet"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-patchwork"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-chemiseshoulderlong"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-tigh-high-boots"
+      }
+    ]
+  },
+  {
+    "code": "witch",
+    "enabled": true,
+    "traits": [ "alchemist", "propagator", "naturalist", "medic", "kind" ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-arm-fortuneteller"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-fortuneteller"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-skirt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-fortuneteller"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbodyover-fortuneteller"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-head-fortune-tellers-scarf"
+      }
+    ]
+  },
+  {
+    "code": "blacksmith",
+    "enabled": true,
+    "traits": [ "blacksmith", "heavyhanded"],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-face-blacksmith"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-shoulder-blacksmith"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-upperbody-blacksmith"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-lowerbody-blacksmith"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-nadiya-foot-blacksmith"
+      },
+      {
+        "type": "item",
+        "code": "sacredlib:blacksmithgloves-plain"
+      }
+    ]
+  },
+  {
+    "code":"artificer",
+    "enabled": true,
+    "traits": [ "carpenter", "tinkerer", "engineer", "weak" ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-face-glasses-clockmaker"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-waist-clockmaker-belt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-clockmaker-shirt"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-clockmaker-pants"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-metalcap-boots"
+      }
+    ]
+  },
+  {
+    "code": "miner",
+    "enabled": true,
+    "traits": [ "earthspeaker", "caveexplorer" ],
+    "gear": [
+      {
+        "type": "item",
+        "code": "game:clothes-face-miner"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbody-miner"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-lowerbody-miner"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-shoulder-miner"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-upperbodyover-miner"
+      },
+      {
+        "type": "item",
+        "code": "game:clothes-foot-miner"
+      }
+    ]
+  },
+  {
+    "code": "homesteader",
+    "enabled": false
+  },
+  
+  {
+    "code": "hunter",
+    "enabled": false
+  },
+  {
+    "code": "guardsman",
+    "enabled": false
+  },
+  {
+    "code": "chef",
+    "enabled": false
+  }
+]

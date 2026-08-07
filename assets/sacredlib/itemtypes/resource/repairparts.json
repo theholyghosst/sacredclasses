@@ -1,0 +1,80 @@
+{
+  "code": "repairparts",
+  "enabled": true,
+  "variantgroups": [
+    {
+      "code": "metal",
+      "states": [ "copper", "tinbronze", "bismuthbronze", "iron", "meteoriciron", "steel" ]
+    }
+  ],
+  "shape": { "base": "sacredlib:item/repairparts" },
+  "textures": {
+    "metal": { "base": "game:block/metal/ingot/{metal}" },
+    "string": { "base": "game:block/transparent" },
+    "handle": { "base": "game:block/transparent" }
+  },
+  "creativeinventory": {
+    "general": [ "*" ],
+    "items": [ "*" ],
+    "sacredlib": [ "*" ]
+  },
+  "heldTpUseAnimation": "interactstatic",
+  "maxstacksize": 16,
+  "fpHandTransform": {
+    "translation": {
+      "x": 0.15,
+      "y": -0.2,
+      "z": 0
+    },
+    "rotation": {
+      "x": -180,
+      "y": -130,
+      "z": -180
+    },
+    "scale": 2
+  },
+  "guiTransform": {
+    "rotation": {
+      "x": -39,
+      "y": 46,
+      "z": -180
+    },
+    "origin": {
+      "x": 0.3,
+      "y": -0.15,
+      "z": 0.3
+    },
+    "scale": 4.07
+  },
+  "tpHandTransform": {
+    "rotation": {
+      "x": 0,
+      "y": 84,
+      "z": -1
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 4.1,
+      "z": 1
+    },
+    "scale": 0.72
+  },
+  "groundTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.53
+    },
+    "scale": 4.5
+  }
+}

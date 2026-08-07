@@ -1,0 +1,60 @@
+{
+  "code": "flower-seedling",
+  "class": "FlowerSeedingBlock",
+  "entityclass": "FlowerSeedingBlockEntity",
+  "shape": {
+    "base": "game:block/plant/dirtmound"
+  },
+  "blockmaterial": "Plant",
+  "resistance": 0.5,
+  "variantgroups": [
+    {
+      "code": "type",
+      "states": [
+        "bluebell",
+        "catmint",
+        "cornflower",
+        "cowparsley",
+        "daffodil",
+        "edelweiss",
+        "forgetmenot",
+        "ghostpipewhite",
+        "ghostpipepink",
+        "ghostpipered",
+        "goldenpoppy",
+        "heather",
+        "horsetail",
+        "lilyofthevalley",
+        "lupine-blue",
+        "lupine-orange",
+        "lupine-purple",
+        "lupine-red",
+        "lupine-white",
+        "mugwort",
+        "orangemallow",
+        "redtopgrass",
+        "westerngorse",
+        "wilddaisy",
+        "woad"
+      ]
+    }
+  ],
+  "behaviors": [ { "name": "Unstable" } ],
+  "drops": [
+    {
+      "type": "item",
+      "code": "sacredlib:flowerseedbag-{type}"
+    }
+  ],
+  "textures": {
+    "fertlow": { "base": "game:block/soil/fertlow" }
+  },
+  "sideopaque": {
+    "all": false
+  },
+  "sidesolid": {
+    "all": false
+  },
+  "collisionbox": null,
+  "lightAbsorption": 0
+}

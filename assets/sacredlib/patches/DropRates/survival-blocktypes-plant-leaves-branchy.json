@@ -1,0 +1,8 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/drops/1/dropModbyStat",
+    "value": "sacredlib:stickDropRate",
+    "file": "game:blocktypes/plant/leaves/branchy.json"
+  }
+]

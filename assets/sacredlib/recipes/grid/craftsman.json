@@ -1,0 +1,927 @@
+[
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "andesite" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-blue",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-ash",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "andesite" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 1
+      }
+    },
+    "recipegroup": 1,
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-ash",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "andesite" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "name": "clay",
+        "allowedVariants": [ "red" ],
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-browngolden",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "shale", "basalt", "slate" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-brown",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "claystone", "conglomerate" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-browngolden",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "chalk", "limestone" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-blue",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-brownlight",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "chalk", "limestone" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 1
+      }
+    },
+    "recipegroup": 1,
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-brownlight",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "chalk", "limestone" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "name": "clay",
+        "allowedVariants": [ "red" ],
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-browngolden",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "phyllite", "chert" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-brownweathered",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "peridotite" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-green",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "bauxite" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-orange",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "granite" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-blue",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-tan",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "granite" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 1
+      }
+    },
+    "recipegroup": 1,
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-tan",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "granite" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "name": "clay",
+        "allowedVariants": [ "red" ],
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-browngolden",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "DW,GC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "G": {
+        "type": "item",
+        "code": "game:drygrass",
+        "quantity": 2
+      },
+      "D": {
+        "type": "block",
+        "code": "game:soil-*-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "block",
+        "code": "game:sand-*",
+        "name": "rock",
+        "allowedVariants": [ "sandstone" ],
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:daubraw-yellow",
+      "quantity": 18
+    }
+  },
+  {
+    "ingredientPattern": "CC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-blue",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:rawbrick-blue",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "CC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:rawbrick-fire",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "CC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-red",
+        "quantity": 1
+      }
+    },
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:rawbrick-red",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "_Q,BF",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "F": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 4
+      },
+      "Q": {
+        "type": "item",
+        "code": "game:crushed-quartz"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:crushed-bauxite"
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:refractorybrick-raw-tier1",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "_Q_,BFP",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "F": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 4
+      },
+      "Q": {
+        "type": "item",
+        "code": "game:crushed-quartz"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:crushed-bauxite"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:crushed-olivine"
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:refractorybrick-raw-tier2",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "_Q_,BFP,_I_",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "F": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 4
+      },
+      "Q": {
+        "type": "item",
+        "code": "game:crushed-quartz"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:crushed-bauxite"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:crushed-olivine"
+      },
+      "I": {
+        "type": "item",
+        "code": "game:crushed-ilmenite"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:refractorybrick-raw-tier3",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "CDC,CCC,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "D": {
+        "type": "item",
+        "code": "game:powder-flint"
+      },
+      "C": {
+        "type": "item",
+        "code": "game:clay-red"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 4,
+    "output": {
+      "type": "item",
+      "code": "game:clay-fire",
+      "quantity": 12
+    }
+  },
+  {
+    "ingredientPattern": "CBC,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-blue",
+        "quantity": 1
+      },
+      "B": {
+        "type": "block",
+        "code": "game:crock-blue-raw"
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "name": "biggercrock",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:biggercrock-blue-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CBC,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-red",
+        "quantity": 1
+      },
+      "B": {
+        "type": "block",
+        "code": "game:crock-red-raw"
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "name": "biggercrock",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:biggercrock-red-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CBC,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 1
+      },
+      "B": {
+        "type": "block",
+        "code": "game:crock-fire-raw"
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "name": "biggercrock",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:biggercrock-fire-raw"
+    }
+  },
+  {
+    "ingredientPattern": "___,_C_,_B_",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-blue",
+        "quantity": 1
+      },
+      "B": {
+        "type": "block",
+        "code": "game:bowl-blue-raw"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "deepbowl",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:deepbowl-blue-raw"
+    }
+  },
+  {
+    "ingredientPattern": "___,_C_,_B_",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-red",
+        "quantity": 1
+      },
+      "B": {
+        "type": "block",
+        "code": "game:bowl-red-raw"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "deepbowl",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:deepbowl-red-raw"
+    }
+  },
+  {
+    "ingredientPattern": "___,_C_,_B_",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 1
+      },
+      "B": {
+        "type": "block",
+        "code": "game:bowl-fire-raw"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "deepbowl",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:deepbowl-fire-raw"
+    }
+  },
+  {
+    "ingredientPattern": "___,_B_,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-blue",
+        "quantity": 1
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpot-blue-raw"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotready",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotready-blue-raw"
+    }
+  },
+  {
+    "ingredientPattern": "___,_B_,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-red",
+        "quantity": 1
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpot-red-raw"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotready",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotready-red-raw"
+    }
+  },
+  {
+    "ingredientPattern": "___,_B_,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-fire",
+        "quantity": 1
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpot-fire-raw"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotready",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotready-fire-raw"
+    }
+  }
+]

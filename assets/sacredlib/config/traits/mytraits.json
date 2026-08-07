@@ -1,0 +1,144 @@
+[
+  {
+    "code": "lumberjack",
+    "type": "positive",
+    "attributes": {
+      "ats:wood|axe-?-harvestSpeed": 2.2,
+      "meleeWeaponsDamage": 0.25,
+      "ats:axe-?-reduceDurabilityLoss": 0.7
+    }
+  },
+  {
+    "code": "treewhisperer",
+    "type": "positive",
+    "attributes": {
+      "sacredlib:woodDropRate": 0.75,
+      "sacredlib:treeseedDropRate": 10,
+      "sacredlib:stickDropRate": 3,
+      "sacredlib:fruittreeDropRate": 2
+    }
+  },
+  {
+    "code": "whittler",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "heavyfooted",
+    "type": "negative",
+    "attributes": {
+      "animalSeekingRange": 0.5,
+      "walkingSpeed": -0.1
+    }
+  },
+  {
+    "code": "carpenter",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "potter",
+    "type": "positive",
+    "attributes": {
+      "sacredlib:clayDropRate": 1.5,
+      "ats:handclayformingspeed": 2
+    }
+  },
+  {
+    "code": "mason",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "interiordesigner",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "agoraphobic",
+    "type": "negative",
+    "attributes": {
+      "rangedWeaponsAcc": -0.2,
+      "rangedWeaponsDamage": -0.5
+    }
+  },
+  {
+    "code": "townie",
+    "type": "positive",
+    "attributes": {
+      "walkingSpeed": 1
+    }
+  },
+  {
+    "code": "craftsman",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "naturalist",
+    "type": "positive",
+    "attributes": {
+      "forageDropRate": 2,
+      "animalDetectionRange": -0.8,
+      "wildCropDropRate": 2
+    }
+  },
+  {
+    "code": "alchemist",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "propagator",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "medic",
+    "type": "positive",
+    "attributes": {
+      "ats:healitemusetime": -0.7
+    }
+  },
+  {
+    "code": "blacksmith",
+    "type": "positive",
+    "attributes": {
+      "ats:handsmithingspeed": 2,
+      "ats:bitrecoveryrate": 2,
+      "ats:temperingpowerlossrate": 0.1,
+      "ats:quenchshatterrate": 0.01
+    }
+  },
+  {
+    "code": "engineer",
+    "type": "positive",
+    "attributes": {
+      "rustyGearDropRate": 2,
+      "temporalGearTLRepairCost": -1,
+      "mechanicalsDamage": 3
+    }
+  },
+  {
+    "code": "mechanic",
+    "type": "positive",
+    "attributes": {}
+  },
+  {
+    "code": "caveexplorer",
+    "type": "positive",
+    "attributes": {
+      "ats:cavevisionstrength":  1.2,
+      "ats:pickaxe-?-reduceDurabilityLoss": 0.7
+    }
+  },
+  {
+    "code": "earthspeaker",
+    "type": "positive",
+    "attributes": {
+      "sacredlib:oreDropRate": 3,
+      "miningSpeedMul": 2.2,
+      "sacredlib:stoneDropRate": 3 
+    }
+  }
+]

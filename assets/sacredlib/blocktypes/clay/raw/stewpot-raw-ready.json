@@ -1,0 +1,236 @@
+{
+  "code": "stewpotready",
+  "behaviors": [
+    {
+      "name": "GroundStorable",
+      "properties": {
+        "layout": "SingleCenter",
+        "placeRemoveSound": "game:sounds/player/build",
+        "collisionBox": {
+          "x1": 0,
+          "y1": 0,
+          "z1": 0,
+          "x2": 1,
+          "y2": 0.7,
+          "z2": 1
+        }
+      }
+    },
+    { "name": "Unplaceable" }, // The ground storable obsoletes this being a block. Should be an item, but is kept a block for backwards compatibility
+    { "name": "RightClickPickup" }
+  ],
+  "variantgroups": [
+    {
+      "code": "color",
+      "states": [ "blue", "red", "fire" ]
+    },
+    {
+      "code": "type",
+      "states": [ "raw" ]
+    }
+  ],
+  "shape": { "base": "sacredlib:block/clay/stewpot/base-raw-ready" },
+  "textures": {
+    "ceramic": { "base": "game:block/clay/{color}clay" },
+    "label": { "base": "game:block/transparent" }
+  },
+  "attributes": {
+    "tempGlowMode": 1,
+    "groundStorageTransform": {
+      "translation": {
+        "x": 0,
+        "y": 0.15,
+        "z": 0
+      },
+      "scale": 1.28
+    },
+    "handbook": {
+      "groupBy": [ "stewpot-*-{type}" ]
+    }
+  },
+  "attributesByType": {
+    "stewpotready-red-raw": {
+      "beehivekiln": {
+        "0": {
+          "type": "block",
+          "code": "sacredlib:stewpot-tan-fired"
+        },
+        "1": {
+          "type": "block",
+          "code": "sacredlib:stewpot-orange-fired"
+        },
+        "2": {
+          "type": "block",
+          "code": "sacredlib:stewpot-red-fired"
+        },
+        "3": {
+          "type": "block",
+          "code": "sacredlib:stewpot-brown-fired"
+        }
+      }
+    },
+    "stewpotready-blue-raw": {
+      "beehivekiln": {
+        "0": {
+          "type": "block",
+          "code": "sacredlib:stewpot-cream-fired"
+        },
+        "1": {
+          "type": "block",
+          "code": "sacredlib:stewpot-gray-fired"
+        },
+        "2": {
+          "type": "block",
+          "code": "sacredlib:stewpot-black-fired"
+        },
+        "3": {
+          "type": "block",
+          "code": "sacredlib:stewpot-black-fired"
+        }
+      }
+    },
+    "stewpotready-fire-raw": {
+      "beehivekiln": {
+        "0": {
+          "type": "block",
+          "code": "sacredlib:stewpot-fire-fired"
+        },
+        "1": {
+          "type": "block",
+          "code": "sacredlib:stewpot-fire-fired"
+        },
+        "2": {
+          "type": "block",
+          "code": "sacredlib:stewpot-fire-fired"
+        },
+        "3": {
+          "type": "block",
+          "code": "sacredlib:stewpot-fire-fired"
+        }
+      }
+    }
+  },
+  "combustiblePropsByType": {
+    "stewpotready-fire-raw": {
+      "meltingPoint": 600,
+      "meltingDuration": 30,
+      "smeltedRatio": 1,
+      "smeltingType": "fire",
+      "requiresContainer": false,
+      "smeltedStack": {
+        "type": "block",
+        "code": "sacredlib:stewpot-fire-fired"
+      }
+    },
+    "stewpotready-blue-raw": {
+      "meltingPoint": 600,
+      "meltingDuration": 30,
+      "smeltedRatio": 1,
+      "smeltingType": "fire",
+      "requiresContainer": false,
+      "smeltedStack": {
+        "type": "block",
+        "code": "sacredlib:stewpot-blue-fired"
+      }
+    },
+    "stewpotready-red-raw": {
+      "meltingPoint": 600,
+      "meltingDuration": 30,
+      "smeltedRatio": 1,
+      "smeltingType": "fire",
+      "requiresContainer": false,
+      "smeltedStack": {
+        "type": "block",
+        "code": "sacredlib:stewpot-earthyorange-fired"
+      }
+    }
+  },
+  "doNotRenderAtLod2": true,
+  "blockmaterial": "Ceramic",
+  "creativeinventory": {
+    "general": [ "crock-{color}-raw" ],
+    "decorative": [ "crock-{color}-raw" ],
+    "sacredlib": [ "*" ]
+  },
+  "heldTpIdleAnimation": "holdbothhands",
+  "heldTpUseAnimation": "twohandplaceblock",
+  "replaceable": 400,
+  "resistance": 1.5,
+  "maxStackSize": 8,
+  "lightAbsorption": 0,
+  "sounds": {
+    "walk": "game:walk/stone"
+  },
+  "sideopaque": {
+    "all": false
+  },
+  "sidesolid": {
+    "all": false
+  },
+  "emitsideao": {
+    "all": false
+  },
+  "collisionbox": {
+    "x1": 0,
+    "y1": 0,
+    "z1": 0,
+    "x2": 1,
+    "y2": 1,
+    "z2": 1
+  },
+  "selectionbox": {
+    "x1": 0,
+    "y1": 0,
+    "z1": 0,
+    "x2": 1,
+    "y2": 0.5,
+    "z2": 1
+  },
+  "guiTransform": {
+    "rotation": {
+      "x": -22.6,
+      "y": -125,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.38,
+      "z": 0.5
+    },
+    "scale": 1.53
+  },
+  "groundTransform": {
+    "scale": 3
+  },
+  "fpHandTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0.5
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 2
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.56,
+      "y": -0.03,
+      "z": -0.52
+    },
+    "rotation": {
+      "x": -139,
+      "y": -21,
+      "z": -118
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.01,
+      "z": 0.5
+    },
+    "scale": 0.67
+  }
+}

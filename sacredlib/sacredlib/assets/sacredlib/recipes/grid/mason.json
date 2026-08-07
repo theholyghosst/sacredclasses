@@ -1,0 +1,1456 @@
+[
+  {
+    "ingredientPattern": "H,S",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "tags": [ "tool-chisel" ],
+        "isTool": true
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stone-*",
+        "quantity": 16,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "chalk",
+          "chert",
+          "conglomerate",
+          "limestone",
+          "claystone",
+          "granite",
+          "sandstone",
+          "shale",
+          "basalt",
+          "peridotite",
+          "phyllite",
+          "slate",
+          "bauxite",
+          "suevite",
+          "travertine"
+        ]
+      }
+    },
+    "width": 1,
+    "height": 2,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "item",
+      "code": "game:stonebrick-{rock}",
+      "quantity": 32
+    }
+  },
+  {
+    "ingredientPattern": "SSC,SS_",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stone-*",
+        "quantity": 2,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "chalk",
+          "chert",
+          "conglomerate",
+          "limestone",
+          "claystone",
+          "granite",
+          "sandstone",
+          "shale",
+          "basalt",
+          "peridotite",
+          "phyllite",
+          "slate",
+          "bauxite",
+          "suevite",
+          "whitemarble",
+          "greenmarble",
+          "redmarble",
+          "kimberlite"
+        ]
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestone-{rock}",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "SS_,SCS,SSS",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stone-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "chalk",
+          "chert",
+          "conglomerate",
+          "limestone",
+          "claystone",
+          "granite",
+          "sandstone",
+          "shale",
+          "basalt",
+          "peridotite",
+          "phyllite",
+          "slate",
+          "bauxite",
+          "suevite",
+          "whitemarble",
+          "greenmarble",
+          "redmarble",
+          "kimberlite"
+        ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonestairs-{rock}-up-north-free",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "SSS,_C_",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:clay-*",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stone-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "chalk",
+          "chert",
+          "conglomerate",
+          "limestone",
+          "claystone",
+          "granite",
+          "sandstone",
+          "shale",
+          "basalt",
+          "peridotite",
+          "phyllite",
+          "slate",
+          "bauxite",
+          "suevite",
+          "whitemarble",
+          "greenmarble",
+          "redmarble",
+          "kimberlite"
+        ]
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestoneslab-{rock}-down-free",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "ZGX,ABC,NSG",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "Z": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "X": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "chalk",
+          "chert",
+          "conglomerate",
+          "limestone",
+          "claystone",
+          "granite",
+          "sandstone",
+          "shale",
+          "basalt",
+          "peridotite",
+          "phyllite",
+          "slate",
+          "bauxite",
+          "suevite",
+          "whitemarble",
+          "greenmarble",
+          "redmarble",
+          "kimberlite"
+        ]
+      },
+      "B": {
+        "type": "item",
+        "code": "game:stone-bauxite",
+        "quantity": 1
+      },
+      "A": {
+        "type": "item",
+        "code": "game:stone-andesite",
+        "quantity": 1
+      },
+      "C": {
+        "type": "item",
+        "code": "game:stone-claystone",
+        "quantity": 1
+      },
+      "N": {
+        "type": "item",
+        "code": "game:stone-conglomerate",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stone-shale",
+        "quantity": 1
+      },
+      "G": {
+        "type": "item",
+        "code": "game:stone-granite",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-mixed-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "granite",
+          "peridotite",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-andesite",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-andesite-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "basalt",
+          "shale",
+          "slate"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-basalt",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-basalt-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "bauxite",
+          "chert",
+          "claystone",
+          "sandstone"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-bauxite",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-bauxite-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "chalk",
+          "limestone"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-chalk",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-chalk-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "chert",
+          "conglomerate",
+          "claystone",
+          "sandstone",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-chert",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-chert-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "conglomerate",
+          "claystone",
+          "limestone",
+          "sandstone",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-claystone",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-claystone-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "conglomerate",
+          "claystone",
+          "limestone",
+          "sandstone",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-conglomerate",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-conglomerate-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "granite",
+          "peridotite",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-granite",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-granite-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "chalk",
+          "limestone"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-limestone",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-limestone-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "granite",
+          "peridotite",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-peridotite",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-peridotite-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "conglomerate",
+          "claystone",
+          "sandstone",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-phyllite",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-phyllite-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "conglomerate",
+          "claystone",
+          "limestone",
+          "sandstone",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-sandstone",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-sandstone-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "basalt",
+          "shale",
+          "slate"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-shale",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-shale-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "basalt",
+          "shale",
+          "slate"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-slate",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-slate-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "granite",
+          "peridotite",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-kimberlite",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-kimberlite-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "andesite",
+          "granite",
+          "peridotite",
+          "phyllite"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-suevite",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-suevite-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "chalk",
+          "limestone"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-whitemarble",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-whitemarble-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "chalk",
+          "limestone"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-redmarble",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-redmarble-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,SLG,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:sand-*",
+        "quantity": 1
+      },
+      "G": {
+        "type": "block",
+        "code": "game:gravel-*",
+        "quantity": 1,
+        "name": "rock",
+        "allowedVariants": [
+          "chalk",
+          "limestone"
+        ]
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-greenmarble",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:cobblestonefan-greenmarble-north",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "LLL,LLL,LCL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "L": {
+        "type": "item",
+        "code": "game:stone-*",
+        "name": "rock",
+        "allowedVariants": [ "andesite", "chalk", "chert", "conglomerate", "limestone", "claystone", "granite", "sandstone", "shale", "basalt", "peridotite", "phyllite", "slate", "bauxite", "suevite" ]
+      },
+      "C": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [ "andesite", "chalk", "chert", "conglomerate", "limestone", "claystone", "granite", "sandstone", "shale", "basalt", "peridotite", "phyllite", "slate", "bauxite", "suevite" ],
+        "quantity": 2
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:drystone-{rock}",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "ABC,DEF,GHI",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "code": "game:stone-bauxite"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:stone-granite"
+      },
+      "C": {
+        "type": "item",
+        "code": "game:stone-limestone"
+      },
+      "D": {
+        "type": "item",
+        "code": "game:stone-conglomerate"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:stone-andesite"
+      },
+      "G": {
+        "type": "item",
+        "code": "game:stone-claystone"
+      },
+      "E": {
+        "type": "item",
+        "code": "game:stone-chalk"
+      },
+      "I": {
+        "type": "item",
+        "code": "game:stone-phyllite"
+      },
+      "H": {
+        "type": "item",
+        "code": "game:stonebrick-*",
+        "name": "rock",
+        "allowedVariants": [ "andesite", "chalk", "chert", "conglomerate", "limestone", "claystone", "granite", "sandstone", "shale", "basalt", "peridotite", "phyllite", "slate", "bauxite", "travertine" ],
+        "quantity": 2
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:drystone-mixed",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "_L_,LLL,LLL",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "L": {
+        "type": "item",
+        "code": "game:stone-*",
+        "name": "rock",
+        "allowedVariants": [ "andesite", "chalk", "chert", "conglomerate", "limestone", "claystone", "granite", "sandstone", "shale", "basalt", "peridotite", "phyllite", "slate", "bauxite", "kimberlite", "suevite", "whitemarble", "redmarble", "greenmarble" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:drystonefence-{rock}-ew-free",
+      "quantity": 3
+    }
+  },
+  {
+    "ingredientPattern": "AHB,CDE,FGI",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "A": {
+        "type": "item",
+        "code": "game:stone-bauxite"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:stone-granite"
+      },
+      "C": {
+        "type": "item",
+        "code": "game:stone-limestone"
+      },
+      "D": {
+        "type": "item",
+        "code": "game:stone-conglomerate"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:stone-andesite"
+      },
+      "G": {
+        "type": "item",
+        "code": "game:stone-claystone"
+      },
+      "E": {
+        "type": "item",
+        "code": "game:stone-chalk"
+      },
+      "I": {
+        "type": "item",
+        "code": "game:stone-phyllite"
+      },
+      "H": {
+        "type": "item",
+        "tags": [ "tool-hammer" ],
+        "isTool": true
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:drystonefence-mixed-ew-free",
+      "quantity": 3
+    }
+  },
+  {
+    "ingredientPattern": "H_,C_,SS",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "tags": [ "tool-hammer" ],
+        "isTool": true
+      },
+      "C": {
+        "type": "item",
+        "tags": [ "tool-chisel" ],
+        "isTool": true
+      },
+      "S": {
+        "type": "block",
+        "code": "game:rockpolished-*",
+        "name": "rock",
+        "allowedVariants": [ "andesite", "chalk", "chert", "conglomerate", "limestone", "claystone", "granite", "sandstone", "shale", "basalt", "peridotite", "phyllite", "slate", "redmarble", "whitemarble", "greenmarble", "bauxite", "suevite", "kimberlite" ]
+      }
+    },
+    "width": 2,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "game:polishedrockslab-{rock}-down-free",
+      "quantity": 6
+    }
+  },
+  {
+    "ingredientPattern": "LLL,_S_",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "L": {
+        "type": "item",
+        "code": "game:stone-*",
+        "name": "rock",
+        "quantity": 1
+      },
+      "S": {
+        "type": "block",
+        "code": "game:soil-*"
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:stonepath-free",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "LLS",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:soil-*"
+      },
+      "L": {
+        "type": "item",
+        "code": "game:stone-*",
+        "name": "rock",
+        "quantity": 2
+      }
+    },
+    "width": 3,
+    "height": 1,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:stonepathslab-free",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "L_,SM",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "L": {
+        "type": "item",
+        "code": "game:stone-*",
+        "name": "rock",
+        "quantity": 4
+      },
+      "M": {
+        "type": "item",
+        "code": "game:stone-*",
+        "name": "rock",
+        "quantity": 2
+      },
+      "S": {
+        "type": "block",
+        "code": "game:soil-*"
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:stonepathstairs-up-north-free",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "WLS",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "W": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "L": {
+        "type": "item",
+        "code": "game:quicklime",
+        "quantity": 2
+      },
+      "S": {
+        "type": "block",
+        "code": "game:sand-*"
+      }
+    },
+    "width": 3,
+    "height": 1,
+    "shapeless": true,
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "game:waterportion"
+        },
+        "requiresLitres": 1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "game:mortar",
+      "quantity": 24
+    }
+  },
+  {
+    "ingredientPattern": "SSS,SLS,SSS",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "L": {
+        "type": "item",
+        "code": "game:quicklime",
+        "quantity": 2
+      },
+      "S": {
+        "type": "block",
+        "code": "game:sand-*"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "shapeless": false,
+    "output": {
+      "type": "block",
+      "code": "game:plaster-plain",
+      "quantity": 16
+    }
+  },
+  {
+    "ingredientPattern": "BBB,BCB",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:mortar"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:claytile-fired-plain-{color}",
+        "quantity": 1
+      }
+    },
+    "allowedVariants": {
+      "color": [ "blue", "fire", "black", "brown", "cream", "earthyorange", "gray", "orange", "red", "tan" ]
+    },
+    "width": 3,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:tileslab-2x2-plain-{color}-down-free",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "BBB,BCB",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:mortar"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:claytile-fired-{pattern}-{color}",
+        "quantity": 1
+      }
+    },
+    "allowedVariants": {
+      "pattern": [ "center", "circle" ],
+      "color": [ "red" ]
+    },
+    "width": 3,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:tileslab-2x2-{pattern}-{color}-down-free",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "BBB,BCB",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:mortar"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:tile-stone-travertine",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:tileslab-2x2-plain-travertine-down-free",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "R,S",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "tags": [ "tool-saw" ],
+        "name": "metal",
+        "allowedVariants": [ "blackbronze", "iron", "meteoriciron", "steel" ],
+        "isTool": true,
+        "toolDurabilityCost": 80
+      },
+      "R": {
+        "type": "block",
+        "code": "game:rock-travertine"
+      }
+    },
+    "width": 1,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:tile-stone-travertine",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "BCB,BBB,BBB",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:mortar"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:claytile-fired-plain-{color}",
+        "quantity": 1
+      }
+    },
+    "allowedVariants": {
+      "color": [ "blue", "fire", "black", "brown", "cream", "earthyorange", "gray", "orange", "red", "tan" ]
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:tile-2x2-plain-{color}",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "BCB,BBB,BBB",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:mortar"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:claytile-fired-{pattern}-{color}",
+        "quantity": 1
+      }
+    },
+    "allowedVariants": {
+      "pattern": [ "center", "circle" ],
+      "color": [ "red" ]
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:tile-2x2-{pattern}-{color}",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "BCB,BBB,BBB",
+    "requiresTrait": "mason",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:mortar"
+      },
+      "B": {
+        "type": "item",
+        "code": "game:tile-stone-travertine",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:tile-2x2-plain-travertine",
+      "quantity": 8
+    }
+  }
+]
+
+  

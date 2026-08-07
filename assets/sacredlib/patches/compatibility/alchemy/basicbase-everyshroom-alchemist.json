@@ -1,0 +1,572 @@
+[
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-shiitake-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-blacktrumpet-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-chanterelle-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-commonmorel-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-greencrackedrussula-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-indigomilkcap-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-kingbolete-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-lobster-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-orangeoakbolete-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-paddystraw-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-puffball-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-redwinecap-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-saffronmilkcap-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-violetwebcap-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  },
+  {
+    "dependsOn": [
+      {
+        "modid": "alchemy"
+      }
+    ],
+    "file": "alchemy:recipes/grid/ingredient/basicbase.json",
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "ingredientPattern": "M,F,T",
+      "requiresTrait": "alchemist",
+      "ingredients": {
+        "M": {
+          "type": "block",
+          "code": "game:mushroom-witchhat-*"
+        },
+        "F": {
+          "type": "block",
+          "code": "game:flower-horsetail-free"
+        },
+        "T": {
+          "type": "item",
+          "code": "alchemy:mortarpestle-*",
+          "isTool": true
+        }
+      },
+      "shapeless": true,
+      "width": 1,
+      "height": 3,
+      "recipegroup": 3,
+      "output": {
+        "type": "item",
+        "code": "alchemy:potionbase-basic"
+      }
+    },
+    "side": "server"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/drops/0/dropModbyStat",
+    "value": "sacredlib:woodDropRate",
+    "file": "game:blocktypes/wood/woodtyped/log.json"
+  }
+]

@@ -1,0 +1,14 @@
+[
+    {
+      "op": "addmerge",
+      "path": "/dropsByType/*/0/quantity/dropModbyStat",
+      "value": "sacredlib:stoneDropRate",
+      "file": "game:blocktypes/stone/ore-graded.json"
+    },
+    {
+      "op": "addmerge",
+      "path": "/dropsByType/*/1/quantity/dropModbyStat",
+      "value": "sacredlib:stoneDropRate",
+      "file": "game:blocktypes/stone/ore-graded.json"
+    }
+  ]

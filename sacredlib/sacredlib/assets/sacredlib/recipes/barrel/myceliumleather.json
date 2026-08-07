@@ -1,0 +1,24 @@
+[
+  {
+    "code": "leather-normal-plain",
+    "sealHours": 108,
+    "ingredients": [
+      {
+        "type": "item",
+        "code": "game:weaktanninportion",
+        "litres": 2,
+        "consumeLitres": 2
+      },
+      {
+        "type": "item",
+        "code": "myceliumleather",
+        "quantity": 2
+      }
+    ],
+    "output": {
+      "type": "item",
+      "code": "game:leather-normal-plain",
+      "stackSize": 1
+    }
+  }
+]

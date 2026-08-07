@@ -1,0 +1,105 @@
+{
+	"code": "blacksmithgloves",
+	"enabled": true,
+	"behaviors": [
+		{ "name": "Wearable" }
+	],
+	"variantgroups": [
+		{
+			"code": "color",
+			"states": [ "black", "plain", "gray", "green", "blue", "pink", "purple", "red", "yellow", "white", "orange" ]
+		}
+	],
+	"storageFlags": 128,
+	"attributes": {
+		"clothescategory": "hand",
+		"warmth": 1.0,
+		"heatResistantGloves": true,
+		"wearableAttachment": true,
+		"handbook": {
+			"extraSections": [
+				{
+					"title": "Hold scolding items",
+					"text": "Annoyed by the process of grabbing tongs everytime the crafty smith came up with these, so no tongs are needed for handling hot items."
+				}
+			]
+		}
+	},
+	"shapeByType": {
+		"*": {
+			"base": "item/wearable/blacksmithgloves"
+		}
+	},
+	"texturesByType": {
+		"*": {
+			"seraph": { "base": "game:block/transparent" },
+			"gloves": { "base": "game:block/leather/{color}" },
+			"gold": { "base": "game:item/resource/plate/copper" },
+			"leather": { "base": "game:block/leather/plain" }
+		}
+	},
+	"creativeinventory": {
+		"general": [ "*" ],
+		"items": [ "*" ],
+		"clothing": [ "*" ],
+		"sacredlib": [ "*" ]
+	},
+	"renderAlphaTest": 0.25,
+	"fpHandTransform": {
+		"translation": {
+			"x": 0.6,
+			"y": 0,
+			"z": -0.5
+		},
+		"rotation": {
+			"x": 180,
+			"y": 42,
+			"z": -29
+		},
+		"scale": 2.5
+	},
+	"tpHandTransform": {
+		"translation": {
+			"x": -0.9,
+			"y": -1,
+			"z": -1
+		},
+		"rotation": {
+			"x": -13,
+			"y": -64,
+			"z": 49
+		},
+		"scale": 0.55
+	},
+	"groundTransform": {
+		"rotation": {
+			"x": 0,
+			"y": 0,
+			"z": 90
+		},
+		"origin": {
+			"x": 0.5,
+			"y": 0.5,
+			"z": 0.5299
+		},
+		"scale": 3.04
+	},
+	"guiTransform": {
+		"translation": {
+			"x": 4,
+			"y": 1,
+			"z": 19
+		},
+		"rotation": {
+			"x": -23,
+			"y": -158,
+			"z": 134
+		},
+		"origin": {
+			"x": 0.52,
+			"y": 0.88,
+			"z": 0.5
+		},
+		"scale": 2.6
+	}
+}

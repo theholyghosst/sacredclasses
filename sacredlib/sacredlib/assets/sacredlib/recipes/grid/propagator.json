@@ -1,0 +1,334 @@
+[
+  {
+    "ingredientPattern": "S,F",
+    "requiresTrait": "propagator",
+    "width": 1,
+    "height": 2,
+    "recipeGroup": 2,
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:shears-*",
+        "name": "metal",
+        "isTool": true
+      },
+      "F": {
+        "type": "block",
+        "code": "game:flower-*-free",
+        "name": "type"
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "flowerseedbag-{type}",
+      "quantity": 3
+    }
+  },
+  {
+    "ingredientPattern": "K,H",
+    "requiresTrait": "propagator",
+    "enabled": true,
+    "shapeless": true,
+    "ingredients": {
+      "K": {
+        "type": "block",
+        "code": "game:pan-wooden",
+        "isTool": true
+      },
+      "H": {
+        "type": "item",
+        "code": "game:grain-*",
+        "quantity": 2,
+        "name": "type",
+        "allowedVariants": [
+          "flax",
+          "rice",
+          "rye",
+          "spelt",
+          "amaranth",
+          "sunflower"
+        ]
+      }
+    },
+    "name": "grainseeds",
+    "width": 1,
+    "height": 2,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-{type}",
+      "quantity": 3
+    }
+  },
+  {
+    "ingredientPattern": "K,H",
+    "requiresTrait": "propagator",
+    "enabled": true,
+    "shapeless": true,
+    "ingredients": {
+      "K": {
+        "type": "item",
+        "code": "game:shears-*",
+        "isTool": true
+      },
+      "H": {
+        "type": "item",
+        "code": "game:vegetable-*",
+        "quantity": 2,
+        "name": "type",
+        "allowedVariants": [
+          "carrot",
+          "cabbage",
+          "onion",
+          "turnip",
+          "parsnip",
+          "bellpepper"
+        ]
+      }
+    },
+    "name": "vegetableseeds",
+    "width": 1,
+    "height": 2,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-{type}",
+      "quantity": 3
+    }
+  },
+  {
+    "ingredientPattern": "K,H",
+    "requiresTrait": "propagator",
+    "enabled": true,
+    "shapeless": true,
+    "ingredients": {
+      "K": {
+        "type": "item",
+        "code": "game:shears-*",
+        "isTool": true
+      },
+      "H": {
+        "type": "item",
+        "code": "game:legume-*",
+        "quantity": 2,
+        "name": "type",
+        "allowedVariants": [ "peanut", "soybean" ]
+      }
+    },
+    "name": "vegetableseeds",
+    "width": 1,
+    "height": 2,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-{type}",
+      "quantity": 3
+    }
+  },
+  {
+    "ingredientPattern": "K,H",
+    "requiresTrait": "propagator",
+    "enabled": true,
+    "shapeless": true,
+    "ingredients": {
+      "K": {
+        "type": "item",
+        "code": "game:shears-*",
+        "isTool": true
+      },
+      "H": {
+        "type": "item",
+        "code": "game:rawcassava-raw",
+        "quantity": 1
+      }
+    },
+    "name": "vegetableseeds",
+    "width": 1,
+    "height": 2,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-cassava",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "K,H",
+    "requiresTrait": "propagator",
+    "enabled": true,
+    "shapeless": true,
+    "ingredients": {
+      "K": {
+        "type": "item",
+        "code": "game:shears-*",
+        "isTool": true
+      },
+      "H": {
+        "type": "item",
+        "code": "game:spice-licorice-raw",
+        "quantity": 1
+      }
+    },
+    "name": "spiceseeds",
+    "width": 1,
+    "height": 2,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-licorice",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "SW",
+    "requiresTrait": "propagator",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:pumpkin-fruit-4"
+      },
+      "W": {
+        "type": "item",
+        "tags": [ "tool-saw" ],
+        "isTool": true
+      }
+    },
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 2,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "game:seeds-pumpkin",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "SWB,X__",
+    "requiresTrait": "propagator",
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:soil-compost-none",
+        "quantity": 1
+      },
+      "W": {
+        "type": "item",
+        "code": "game:compost",
+        "quantity": 2
+      },
+      "B": {
+        "type": "item",
+        "code": "game:bonemeal",
+        "quantity": 2
+      },
+      "X": {
+        "type": "item",
+        "code": "game:saltpeter",
+        "quantity": 2
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "shapeless": true,
+    "output": {
+      "type": "block",
+      "code": "game:soil-high-none",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "BCB,CSC,BCB",
+    "requiresTrait": "propagator",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:compost",
+        "quantity": 2
+      },
+      "S": {
+        "type": "item",
+        "code": "game:powder-charcoal",
+        "quantity": 4
+      },
+      "B": {
+        "type": "item",
+        "code": "game:bonemeal",
+        "quantity": 2
+      }
+    },
+    "recipeGroup": 4,
+    "width": 3,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "game:soil-high-none",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "BGB,GCG,SGS",
+    "requiresTrait": "propagator",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:compost",
+        "quantity": 2
+      },
+      "B": {
+        "type": "item",
+        "code": "game:bonemeal"
+      },
+      "G": {
+        "type": "item",
+        "code": "game:drygrass"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:saltpeter"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "basicbooster",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "SGP,GCG,BGX",
+    "requiresTrait": "propagator",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:compost",
+        "quantity": 2
+      },
+      "B": {
+        "type": "item",
+        "code": "game:bonemeal"
+      },
+      "P": {
+        "type": "item",
+        "code": "game:ore-phosphorite"
+      },
+      "G": {
+        "type": "item",
+        "code": "game:drygrass"
+      },
+      "X": {
+        "type": "item",
+        "code": "game:powder-sulfur"
+      },
+      "S": {
+        "type": "item",
+        "code": "game:potash"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "qualitybooster",
+      "quantity": 4
+    }
+  }
+]

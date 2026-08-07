@@ -1,0 +1,122 @@
+{
+
+  "characterclass-woodsman": "Woodsman",
+  "characterdesc-woodsman": "Woodsmen are at home in the woods, and know how to get the most out of trees. They can be found chopping down trees, or whittling wood into useful items.",
+
+  "trait-lumberjack": "<font color=\"#84FF84\">• Lumberjack </font>",
+  "trait-treewhisperer": "<font color=\"#84FF84\">• Tree Whisperer </font>",
+  "trait-whittler": "<font color=\"#F5DA27\">• Whittler </font>",
+  "trait-carpenter": "<font color=\"#F5DA27\">• Carpenter </font>",
+  "trait-heavyfooted": "<font color=\"#FF8484\">• Heavy Footed </font>",
+
+  "traitname-lumberjack": "Lumberjack",
+  "traitname-treewhisperer": "Tree Whisperer",
+  "traitname-whittler": "Whittler",
+  "traitname-heavyfooted": "Heavy Footed",
+
+  "charattribute-sacredlib:woodDropRate-0.75": "Increased chance for extra logs",
+  "charattribute-sacredlib:treeseedDropRate-10": "Increased chance for tree seed drop rates",
+  "charattribute-sacredlib:stickDropRate-3": "Increased chance to get sticks from branches",
+  "charattribute-ats:wood|axe-?-harvestSpeed-2.2": "Increased speed of tree harvesting",
+  "charattribute-ats:axe-?-reduceDurabilityLoss-0.7": "Axes are more durable in your hands",
+  "charattribute-meleeWeaponsDamage-0.25": "Increased damage with melee weapons",
+  "charattribute-animalSeekingRange-0.5": "Animals will be more likely to seek you out",
+  "charattribute-walkingSpeed--0.1": "Slightly reduced walking speed",
+  "charattribute-sacredlib:fruittreeDropRate-2": "Increased drop rates from fruit trees when harvesting",
+
+
+
+
+
+  "characterclass-craftsman": "Craftsman",
+  "characterdesc-craftsman": "Craftsmen are skilled in a variety of trades, and are known for their ability to create useful items out of raw materials.",
+
+  "traitname-carpenter": "Carpenter",
+  "traitname-potter": "Potter",
+  "traitname-mason": "Mason",
+  "traitname-interiordesigner": "Interior Designer",
+  "traitname-agoraphobic": "Agoraphobic",
+  "traitname-townie": "Townie",
+  "traitname-craftsman": "Craftsman",
+
+  "trait-potter": "<font color=\"#84FF84\">• Potter </font>",
+  "trait-mason": "<font color=\"#F5DA27\">• Mason </font>",
+  "trait-interiordesigner": "<font color=\"#F5DA27\">• Interior Designer </font>",
+  "trait-agoraphobic": "<font color=\"#A80000\">• Agoraphobic </font>",
+  "trait-townie": "<font color=\"#84FF84\">• Townie </font>",
+  "trait-craftsman": "<font color=\"#F5DA27\">• Craftsman </font>",
+
+  "charattribute-sacredlib:clayDropRate-1.5": "Increased clay drop rates when digging in dirt with a shovel",
+  "charattribute-ats:handclayformingspeed-2": "Faster clayforming",
+  "charattribute-rangedWeaponsAcc--0.2": "Less accuracy with ranged weapons",
+  "charattribute-rangedWeaponsDamage--0.5": "Less damage with ranged weapons",
+  "charattribute-walkingSpeed-1": "Faster walking speed",
+
+
+
+
+
+  "characterclass-witch": "Witch",
+  "characterdesc-witch": "Witches are mysterious figures who are said to have a deep connection to nature and the supernatural. They are often feared and misunderstood by others, but they are also known to be powerful and wise.",
+
+  "traitname-naturalist": "Naturalist",
+  "traitname-alchemist": "Alchemist",
+  "traitname-propagator": "Propagator",
+  "traitname-medic": "Medic",
+
+  "trait-naturalist": "<font color=\"#84FF84\">• Naturalist </font>",
+  "trait-alchemist": "<font color=\"#F5DA27\">• Alchemist </font>",
+  "trait-propagator": "<font color=\"#F5DA27\">• Propagator </font>",
+  "trait-medic": "<font color=\"#84FF84\">• Medic </font>",
+
+  "charattribute-forageDropRate-2": "Increased drop rates from foragables",
+  "charattribute-animalDetectionRange--0.8": "Animals will be less likely to detect you",
+  "charattribute-ats:healitemusetime--0.7": "Faster use time for healing items",
+  "charattribute-wildCropDropRate-2": "Increased drop rates from wild crops",
+  "charattribute-sacredlib:produceDropRate-10": "Increased drop rates from produce when harvesting crops",
+
+
+
+
+
+  "characterclass-blacksmith": "Blacksmith",
+  "characterdesc-blacksmith": "Blacksmiths are skilled in the art of forging metal, and are known for their ability to create powerful weapons and armor.",
+
+  "traitname-blacksmith": "Blacksmith",
+  "trait-blacksmith": "<font color=\"#84FF84\">• Blacksmith </font>",
+
+  "charattribute-ats:handsmithingspeed-2": "Faster smithing",
+  "charattribute-ats:bitrecoveryrate-2": "Gains metal bits from splitting",
+  "charattribute-ats:temperingpowerlossrate-0.1": "Less power lost when tempering",
+  "charattribute-ats:quenchshatterrate-0.01": "Items less likely to shatter when quenching",
+
+
+
+
+  "characterclass-artificer": "Artificer",
+  "characterdesc-artificer": "Artificers are skilled in the art of crafting magical items, and are known for their ability to create powerful artifacts.",
+
+  "traitname-engineer": "Engineer",
+  "trait-engineer": "<font color=\"#84FF84\">• Engineer </font>",
+  "traitname-tinkerer": "Tinkerer",
+  "trait-tinkerer": "<font color=\"#F5DA27\">• Tinkerer </font>",
+
+  "charattribute-rustyGearDropRate-2": "More rusty gears",
+  "charattribute-temporalGearTLRepairCost-1": "Cheaper to repair Translocators",
+  "charattribute-mechanicalsDamage-3": "More damage to mechanical enemies",
+
+
+  "characterclass-miner": "Miner",
+  "characterdesc-miner": "Miners are skilled in the art of mining, and are known for their ability to extract valuable resources from the earth.",
+
+  "traitname-earthspeaker": "Earthspeaker",
+  "trait-earthspeaker": "<font color=\"#84FF84\">• Earthspeaker </font>",
+  "traitname-caveexplorer": "Cave Explorer",
+  "trait-caveexplorer": "<font color=\"#F5DA27\">• Cave Explorer </font>",
+
+  "charattribute-miningSpeedMul-2.2": "Increased speed of mining",
+  "charattribute-sacredlib:oreDropRate-3": "Increased drop rates from ores when mining",
+  "charattribute-sacredlib:stoneDropRate-3": "Increased drop rates from stones when mining",
+  "charattribute-ats:pickaxe-?-reduceDurabilityLoss-0.7": "Pickaxes lose less durability when mining",
+  "charattribute-ats:cavevisionstrength-1.2": "Natural night-vision when in caves"
+}

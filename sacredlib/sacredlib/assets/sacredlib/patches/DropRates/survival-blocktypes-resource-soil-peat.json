@@ -1,0 +1,8 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/drops/0/dropModbyStat",
+    "value": "sacredlib:peatDropRate",
+    "file": "game:blocktypes/soil/peat.json"
+  }
+]

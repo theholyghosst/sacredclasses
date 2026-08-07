@@ -1,0 +1,236 @@
+[
+  {
+    "ingredientPattern": "__H,SRP,__C",
+    "requiresTrait": "mastercraftsman",
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-tinbronze",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:leather-normal-plain"
+      },
+      "R": {
+        "type": "item",
+        "code": "game:rod-tinbronze"
+      },
+      "H": {
+        "type": "item",
+        "tags": [ "tool-hammer" ],
+        "isTool": true
+      },
+      "C": {
+        "type": "block",
+        "code": "game:claypot-*-fired"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "averageDurability": false,
+    "output": {
+      "type": "block",
+      "code": "game:dirtyclaypot-tinbronze-empty",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "__H,SRP,__C",
+    "requiresTrait": "mastercraftsman",
+    "shapeless": true,
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "game:metalplate-blackbronze",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:leather-normal-plain"
+      },
+      "R": {
+        "type": "item",
+        "code": "game:rod-blackbronze"
+      },
+      "H": {
+        "type": "item",
+        "tags": [ "tool-hammer" ],
+        "isTool": true
+      },
+      "C": {
+        "type": "block",
+        "code": "game:dirtyclaypot-tinbronze-empty"
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "averageDurability": false,
+    "output": {
+      "type": "block",
+      "code": "game:dirtyclaypot-blackbronze-empty",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "CCC,CBC,CCC",
+    "requiresTrait": "mastercraftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-copper",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-copper-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CCC,CBC,CCC",
+    "requiresTrait": "mastercraftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:crushed-iron",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipegroup": 2,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-iron-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CCC,CBC,CCC",
+    "requiresTrait": "mastercraftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-gold",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-gold-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CCC,CBC,CCC",
+    "requiresTrait": "mastercraftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-silver",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-silver-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CTC,CBC,CCC",
+    "requiresTrait": "mastercraftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-copper",
+        "quantity": 12
+      },
+      "T": {
+        "type": "item",
+        "code": "em:crushed-metal-tin",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-tinbronze-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CTC,CBC,CSC",
+    "requiresTrait": "mastercraftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-copper",
+        "quantity": 12
+      },
+      "T": {
+        "type": "item",
+        "code": "em:crushed-metal-gold",
+        "quantity": 12
+      },
+      "S": {
+        "type": "item",
+        "code": "em:crushed-metal-silver",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-blackbronze-raw"
+    }
+  }
+]

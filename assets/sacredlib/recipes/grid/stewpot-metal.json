@@ -1,0 +1,162 @@
+[
+  {
+    "ingredientPattern": "CCC,CBC,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-copper",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-copper-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CCC,CBC,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "game:crushed-iron",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipegroup": 2,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-iron-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CCC,CBC,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-gold",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-gold-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CCC,CBC,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-silver",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-silver-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CTC,CBC,CCC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-copper",
+        "quantity": 12
+      },
+      "T": {
+        "type": "item",
+        "code": "em:crushed-metal-tin",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-tinbronze-raw"
+    }
+  },
+  {
+    "ingredientPattern": "CTC,CBC,CSC",
+    "requiresTrait": "craftsman",
+    "ingredients": {
+      "C": {
+        "type": "item",
+        "code": "em:crushed-metal-copper",
+        "quantity": 12
+      },
+      "T": {
+        "type": "item",
+        "code": "em:crushed-metal-gold",
+        "quantity": 12
+      },
+      "S": {
+        "type": "item",
+        "code": "em:crushed-metal-silver",
+        "quantity": 12
+      },
+      "B": {
+        "type": "block",
+        "code": "sacredlib:stewpotready-*-raw",
+        "name": "color",
+        "allowedvariants": [ "blue", "fire", "red" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "name": "stewpotmetallic",
+    "output": {
+      "type": "block",
+      "code": "sacredlib:stewpotmetallic-blackbronze-raw"
+    }
+  }
+]

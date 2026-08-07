@@ -6,8 +6,10 @@
     "authors": [
         "theholyghosst"
     ],
-    "description": "To be added",
-    "version": "1.0.0",
+    "description": "library for all things Sacred Cove mods",
+    "version": "1.1.4",
     "dependencies": {
+      "allthestats": "1.10.1",
+      "em": "3.7.0"
     }
 }

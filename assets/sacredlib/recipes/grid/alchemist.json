@@ -1,0 +1,32 @@
+[
+  {
+    "ingredientPattern": "S,X,C",
+    "requiresTrait": "alchemist",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:saltpeter",
+        "quantity": 4
+      },
+      "X": {
+        "type": "item",
+        "code": "game:powder-sulfur",
+        "quantity": 2
+      },
+      "C": {
+        "type": "item",
+        "code": "game:ore-bituminouscoal"
+      }
+    },
+    "name": "blastingpowder",
+    "width": 1,
+    "height": 3,
+    "shapeless": true,
+    "output": {
+      "type": "item",
+      "code": "game:blastingpowder",
+      "quantity": 10
+    }
+  }
+]  
+  

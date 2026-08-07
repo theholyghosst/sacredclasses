@@ -1,0 +1,198 @@
+[
+  {
+    "ingredientPattern": "CBF",
+    "requiresTrait": "detonator",
+    "ingredients": {
+      "B": {
+        "type": "item",
+        "code": "game:blastingpowder",
+        "quantity": 3
+      },
+      "C": {
+        "type": "item",
+        "code": "game:flaxtwine"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:linen-*"
+      }
+    },
+    "name": "bomb-ore",
+    "width": 3,
+    "height": 1,
+    "shapeless": true,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:bomb-ore",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "_P_,CBF",
+    "requiresTrait": "detonator",
+    "ingredients": {
+      "P": {
+        "type": "item",
+        "code": "game:powder-iron-oxide",
+        "quantity": 6
+      },
+      "B": {
+        "type": "item",
+        "code": "game:blastingpowder",
+        "quantity": 3
+      },
+      "C": {
+        "type": "item",
+        "code": "game:flaxtwine"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:linen-*"
+      }
+    },
+    "name": "bomb-stone",
+    "width": 3,
+    "height": 2,
+    "shapeless": true,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:bomb-stone",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "SPS,CBF",
+    "requiresTrait": "detonator",
+
+    "ingredients": {
+      "S": {
+        "type": "block",
+        "code": "game:metal-scraps",
+        "quantity": 2
+      },
+      "P": {
+        "type": "item",
+        "code": "game:powder-iron-oxide",
+        "quantity": 6
+      },
+      "B": {
+        "type": "item",
+        "code": "game:blastingpowder",
+        "quantity": 3
+      },
+      "C": {
+        "type": "item",
+        "code": "game:flaxtwine"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:linen-*"
+      }
+    },
+    "name": "bomb-scrap",
+    "width": 3,
+    "height": 2,
+    "shapeless": true,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:bomb-scrap",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "SPS,CBF",
+    "requiresTrait": "detonator",
+
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-{metal}",
+        "quantity": 2
+      },
+      "P": {
+        "type": "item",
+        "code": "game:powder-iron-oxide",
+        "quantity": 6
+      },
+      "B": {
+        "type": "item",
+        "code": "game:blastingpowder",
+        "quantity": 3
+      },
+      "C": {
+        "type": "item",
+        "code": "game:flaxtwine"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:linen-*"
+      }
+    },
+    "allowedVariants": {
+      "metal": [ "copper", "blackbronze", "tinbronze", "bismuthbronze", "iron", "silver", "gold", "meteoriciron", "steel", "electrum" ]
+    },
+    "recipegroup": 1,
+    "name": "bomb-scrap",
+    "width": 3,
+    "height": 2,
+    "shapeless": true,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:bomb-scrap",
+      "quantity": 8
+    }
+  },
+  {
+    "ingredientPattern": "SPT,CBF",
+    "requiresTrait": "detonator",
+
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "code": "game:metalnailsandstrips-{metal}",
+        "quantity": 2
+      },
+      "T": {
+        "type": "block",
+        "code": "game:metal-scraps",
+        "quantity": 2
+      },
+      "P": {
+        "type": "item",
+        "code": "game:powder-iron-oxide",
+        "quantity": 6
+      },
+      "B": {
+        "type": "item",
+        "code": "game:blastingpowder",
+        "quantity": 3
+      },
+      "C": {
+        "type": "item",
+        "code": "game:flaxtwine"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:linen-*"
+      }
+    },
+    "allowedVariants": {
+      "metal": [ "copper", "blackbronze", "tinbronze", "bismuthbronze", "iron", "silver", "gold", "meteoriciron", "steel", "electrum" ]
+    },
+    "recipegroup": 2,
+    "name": "bomb-scrap",
+    "width": 3,
+    "height": 2,
+    "shapeless": true,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:bomb-scrap",
+      "quantity": 8
+    }
+  }
+]

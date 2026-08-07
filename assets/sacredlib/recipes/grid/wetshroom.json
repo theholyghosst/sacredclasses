@@ -1,0 +1,880 @@
+[
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-golddropmilkcap-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-golddropmilkcap"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-earthball-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-earthball"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-deathcap-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-deathcap"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-flyagaric-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-flyagaric"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-devilbolete-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-devilbolete"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-bitterbolete-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-bitterbolete"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-funeralbell-normal-*"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-funeralbell"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-elfinsaddle-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-elfinsaddle"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-pinkbonnet-normal-*"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-pinkbonnet"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-devilstooth-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-devilstooth"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-jackolantern-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-jackolantern"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-golddropmilkcap-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-golddropmilkcap"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-earthball-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-earthball"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-deathcap-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-deathcap"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-flyagaric-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-flyagaric"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-devilbolete-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-devilbolete"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-bitterbolete-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-bitterbolete"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-funeralbell-normal-*"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-funeralbell"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-elfinsaddle-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-elfinsaddle"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-pinkbonnet-normal-*"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-pinkbonnet"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-devilstooth-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-devilstooth"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-jackolantern-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-jackolantern"
+    }
+  },
+
+
+
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-foolsconecap-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-foolsconecap"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-laughingjim-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-laughingjim"
+    }
+  },
+  {
+    "ingredientPattern": "HFK",
+    "requiresTrait": "druid",
+    "width": 3,
+    "height": 1,
+    "ingredients": {
+      "H": {
+        "type": "block",
+        "code": "game:woodbucket"
+      },
+      "F": {
+        "type": "block",
+        "code": "game:mushroom-sickener-normal"
+      },
+      "K": {
+        "type": "item",
+        "tags": [ "tool-knife" ],
+        "isTool": true,
+        "toolDurabilityCost": 1
+      }
+    },
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "waterportion"
+        },
+        "requiresLitres": 0.1
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "sacredlib:wetshroom-sickener"
+    }
+  }
+]

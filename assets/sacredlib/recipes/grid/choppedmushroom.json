@@ -1,0 +1,32 @@
+[
+  {
+    "ingredientPattern": "K,M,B",
+    "width": 1,
+    "height": 3,
+    "ingredients": {
+      "K": {
+        "type": "item",
+        "tags": ["tool-knife"],
+        "istool": true,
+        "toolDurabilityCost": 2
+      },
+      "M": {
+        "type": "block",
+        "code": "game:mushroom-*-normal-north",
+        "name": "mushroom",
+        "allowedVariants": ["tinderhoof", "reishi", "pinkoyster", "whiteoyster"],
+        "quantity": 1
+      },
+      "B": {
+        "type": "item",
+        "code": "game:plank-*",
+        "quantity": 0
+      }
+
+    },
+    "output": {
+      "type": "item",
+      "code": "choppedmushroom"
+    }
+  }
+]

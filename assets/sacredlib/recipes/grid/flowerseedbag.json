@@ -1,0 +1,28 @@
+{
+  "ingredientPattern": "S,F,R",
+  "width": 1,
+  "height": 3,
+  "ingredients": {
+    "S": {
+      "type": "item",
+      "code": "game:shears-*",
+      "name": "metal",
+      "isTool": true
+    },
+    "F": {
+      "type": "block",
+      "code": "game:flower-*-free",
+      "name": "type"
+    },
+    "R": {
+      "type": "item",
+      "code": "game:rot",
+      "quantity": 4
+    }
+  },
+  "output": {
+    "type": "item",
+    "code": "flowerseedbag-{type}",
+    "quantity": 2
+  }
+}

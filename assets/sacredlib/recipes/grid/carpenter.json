@@ -1,0 +1,287 @@
+[
+  {
+    "ingredientPattern": "HC_,RSF",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "tags": [ "tool-hammer" ],
+        "isTool": true,
+        "toolDurabilityCost": 55
+      },
+      "C": {
+        "type": "item",
+        "tags": [ "tool-chisel" ],
+        "isTool": true,
+        "toolDurabilityCost": 35
+      },
+      "R": {
+        "type": "item",
+        "code": "game:resin"
+      },
+      "S": {
+        "type": "block",
+        "code": "game:log-placed-*-ud",
+        "quantity": 2
+      },
+      "F": {
+        "type": "item",
+        "code": "game:fat-rendered"
+      }
+    },
+    "width": 3,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:windmillrotor-wood-north",
+      "quantity": 2
+    }
+  },
+  {
+    "ingredientPattern": "H_,SF",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "tags": [ "tool-saw" ],
+        "isTool": true
+      },
+      "S": {
+        "type": "block",
+        "code": "game:log-placed-*-ud",
+        "name": "wood"
+      },
+      "F": {
+        "type": "item",
+        "code": "game:fat-rendered"
+      }
+    },
+    "width": 2,
+    "height": 2,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:woodenaxle-ud",
+      "quantity": 4
+    }
+  },
+  {
+    "ingredientPattern": "HCX,PRS,A_A",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "tags": [ "tool-hammer" ],
+        "isTool": true,
+        "toolDurabilityCost": 5
+      },
+      "C": {
+        "type": "item",
+        "tags": [ "tool-chisel" ],
+        "isTool": true,
+        "toolDurabilityCost": 10
+      },
+      "X": {
+        "type": "item",
+        "tags": [ "tool-saw" ],
+        "isTool": true,
+        "toolDurabilityCost": 30
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "name": "wood",
+        "quantity": 2
+      },
+      "A": {
+        "type": "item",
+        "code": "game:plank-*",
+        "name": "wood",
+        "quantity": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick",
+        "quantity": 8
+      },
+      "R": {
+        "type": "item",
+        "code": "game:resin",
+        "quantity": 1
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:largegearsection-wood",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "H_P,CP_,P_R",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "H": {
+        "type": "item",
+        "tags": [ "tool-hammer" ],
+        "isTool": true,
+        "toolDurabilityCost": 25
+      },
+      "C": {
+        "type": "item",
+        "tags": [ "tool-chisel" ],
+        "isTool": true,
+        "toolDurabilityCost": 7
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "name": "wood",
+        "quantity": 2
+      },
+      "R": {
+        "type": "item",
+        "code": "game:resin",
+        "quantity": 2
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:helvehammerbase-north",
+      "quantity": 3
+    }
+  },
+  {
+    "ingredientPattern": "PSP,PLP,PRP",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "S": {
+        "type": "item",
+        "tags": [ "tool-saw" ],
+        "isTool": true,
+        "toolDurabilityCost": 40
+      },
+      "P": {
+        "type": "item",
+        "code": "game:plank-*",
+        "quantity": 4
+      },
+      "L": {
+        "type": "item",
+        "code": "game:plank-*",
+        "quantity": 3
+      },
+      "R": {
+        "type": "block",
+        "code": "game:rock-*",
+        "name": "rock",
+        "allowedVariants": [ "andesite", "granite", "basalt", "peridotite" ]
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:pulverizerframe-north",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "_B_,BAB,_B_",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "A": {
+        "type": "block",
+        "code": "game:supportbeam-{wood}",
+        "quantity": 4
+      },
+      "B": {
+        "type": "item",
+        "code": "game:bracket-heavy-{metal}"
+      }
+    },
+    "allowedVariants": {
+      "wood": [ "oak", "maple", "kapok", "redwood", "ebony", "walnut", "purpleheart" ],
+      "metal": [ "iron", "meteoriciron", "steel" ]
+    },
+    "width": 3,
+    "height": 3,
+    "recipeGroup": 2,
+    "output": {
+      "type": "block",
+      "code": "game:windmillrotor-metal-north",
+      "quantity": 1
+    }
+  },
+  {
+    "ingredientPattern": "_BS,BSL,SLL",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "B": {
+        "type": "block",
+        "code": "game:supportbeam-*",
+        "name": "wood",
+        "allowedVariants": [ "birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "purpleheart" ],
+        "quantity": 2
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick",
+        "quantity": 2
+      },
+      "L": {
+        "type": "block",
+        "code": "game:linen-*",
+        "quantity": 2
+      }
+    },
+    "width": 3,
+    "height": 3,
+    "recipegroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:sail",
+      "quantity": 10
+    }
+  },
+  {
+    "ingredientPattern": "_BS,BSL,SLL",
+    "requiresTrait": "carpenter",
+    "ingredients": {
+      "B": {
+        "type": "block",
+        "code": "game:supportbeam-{wood}",
+        "quantity": 4
+      },
+      "S": {
+        "type": "item",
+        "code": "game:plank-{plank}",
+        "quantity": 4
+      },
+      "L": {
+        "type": "block",
+        "code": "game:linen-*",
+        "quantity": 4
+      }
+    },
+    "allowedVariants": {
+      "wood": [ "oak", "maple", "kapok", "redwood", "ebony", "walnut", "purpleheart" ],
+      "plank": [ "birch", "oak", "maple", "pine", "acacia", "kapok", "baldcypress", "larch", "redwood", "ebony", "walnut", "purpleheart" ]
+    },
+    "width": 3,
+    "height": 3,
+    "recipegroup": 2,
+    "output": {
+      "type": "item",
+      "code": "game:sail-large-oak",
+      "quantity": 10
+    }
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {
+    "op": "addmerge",
+    "path": "/drops/0/dropModbyStat",
+    "value": "sacredlib:treeseedDropRate",
+    "file": "game:blocktypes/plant/leaves/normal.json"
+  }
+]

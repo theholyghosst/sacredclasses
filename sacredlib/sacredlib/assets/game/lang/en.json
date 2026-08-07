@@ -1,20 +1,282 @@
 {
-  "characterclass-forester": "Forester",
-  "characterdesc-forester": "Foresters are at home in the woods, and know how to get the most out of trees. They can be found chopping down trees, or whittling wood into useful items. They are also known to be quite friendly, and will often help out other travelers they meet in the forest.",
+  //woodsman class + traits
+  "characterclass-woodsman": "Woodsman",
+  "characterdesc-woodsman": "<font color=\"#99c9f9\"><i>Woodsmen are at home in the woods, and know how to get the most out of trees. They can be found chopping down trees, or carving wood into useful building material.</i></font>",
 
-
-  "trait-lumberjack": "<font color=\"#00A822\">• Lumberjack </font>",
-  "trait-treewhisperer": "<font color=\"#00A822\">• Tree Whisperer </font>",
-  "trait-whittler": "<font color=\"#00A822\">• Whittler </font>",
-
+  "trait-lumberjack": "<font color=\"#84FF84\">• Lumberjack: Lumberjacks are well equiped to use axes to their full potential </font>",
+  "trait-treewhisperer": "<font color=\"#84FF84\">• Tree Whisperer: Tree Whisperers are able to get more out of trees than the average person </font>",
+  "trait-carpenter": "<font color=\"#F5DA27\">• Carpenter: Carpenters are able to build and repair wooden structures with ease </font>",
+  "trait-heavyfooted": "<font color=\"#FF8484\">• Heavy-Footed: Heavy-Footed individuals are less stealthy and more likely to be detected by animals </font>",
 
   "traitname-lumberjack": "Lumberjack",
   "traitname-treewhisperer": "Tree Whisperer",
-  "traitname-whittler": "Whittler",
+  "traitname-heavyfooted": "Heavy-Footed",
+  "traitname-carpenter": "Carpenter",
+
+  "traitdesc-carpenter": "Exclusive craftable <a href=\"handbooksearch:// board or quarter logs or support beams \">construction material</a>",
+
+  "charattribute-ats:wood|axe-?-harvestSpeed-2.2": "Faster tree chopping",
+  "charattribute-sacredlib:woodDropRate-0.75": "Increased wood drop rates when chopping trees",
+  "charattribute-sacredlib:treeseedDropRate-10": "Increased tree seed drop rates",
+  "charattribute-sacredlib:stickDropRate-3": "Increased stick drop rates",
+  "charattribute-ats:axe-?-meleeDamageMult-0.75": "Increased damage with axes",
+  "charattribute-ats:axe-?-reduceDurabilityLoss-0.7": "Axes lose less durability when chopping trees",
+  "charattribute-animalSeekingRange-0.5": "Animals will be more likely to detect you",
+  "charattribute-walkingSpeed--0.1": "Slower walking speed",
+  "charattribute-sacredlib:charcoalDropRate-1.2": "You get more yield from charcoal pits",
 
 
-  "charattribute-treeChopSpeedMul-0.5": "+50% Tree Chop Speed",
-  "charattribute-woodYieldMultiplier-0.25": "+25% chance for an extra log",
-  "charattribute-treeseedDropRate-2": "Double tree seed drop rates",
-  "charattribute-stickDropRate-2": "Double chance to get sticks from branches"
+
+  //craftsman class + traits
+  "characterclass-craftsman": "Craftsman",
+  "characterdesc-craftsman": "<font color=\"#99c9f9\"><i>Craftsmen are skilled in a variety of trades, and are known for their ability to create useful items out of raw materials.</i></font>",
+
+
+  "traitname-potter": "Potter",
+  "traitname-mason": "Mason",
+  "traitname-interiordesigner": "Interior Designer",
+  "traitname-agoraphobic": "Agoraphobic",
+  "traitname-townie": "Townie",
+  "traitname-siltseeker": "Silt Seeker",
+  "traitname-technician": "Technician",
+
+  "traitdesc-technician": "Exclusive craftable <a href=\"handbooksearch:// largegear3 \">cheaper mechanical parts</a>",
+  "traitdesc-potter": "Exclusive craftable <a href=\"handbooksearch:// raw brick or raw daub \">ceramic items</a>",
+  "traitdesc-mason": "Exclusive craftable <a href=\"handbooksearch:// cobblestone or ashlar block \">stonework items</a>",
+  "traitdesc-interiordesigner": "Exclusive craftable <a href=\"handbooksearch:// wallpaper \">wallpapers</a>",
+
+  "trait-potter": "<font color=\"#F5DA27\">• Potter: Potters are reknowned for their ceramic works. </font>",
+  "trait-mason": "<font color=\"#F5DA27\">• Mason: A Masons skills in stonework are undefeated </font>",
+  "trait-interiordesigner": "<font color=\"#F5DA27\">• Interior Designer: Interior Designers know the tricks to making a house into a home </font>",
+  "trait-agoraphobic": "<font color=\"#ff8484\">• Agoraphobic: Agoraphobics struggle with open spaces </font>",
+  "trait-townie": "<font color=\"#84FF84\">• Townie: Townies benefit the most from staying in town </font>",
+  "trait-siltseeker": "<font color=\"#84FF84\">• Silt Seeker: Silt Seekers have more luck obtaining resources found in soil </font>",
+  "trait-technician": "<font color=\"#F5DA27\">• Technician: Technician are able to craft a variety of wooden items with ease </font>",
+
+
+  "charattribute-sacredlib:clayDropRate-1.5": "Increased clay drop rates",
+  "charattribute-ats:handclayformingspeed-2": "Faster clayforming",
+  "charattribute-rangedWeaponsAcc--0.2": "Less accuracy with ranged weapons",
+  "charattribute-rangedWeaponsDamage--0.5": "Less damage with ranged weapons",
+  "charattribute-sacredlib:onTheRoad-0.1": "Faster walking speed on paths",
+  "charattribute-sacredlib:peatDropRate-1.5": "Increased peat drop rates",
+
+
+
+  //witch class + traits
+  "characterclass-witch": "Witch",
+  "characterdesc-witch": "<font color=\"#99c9f9\"><i>Witches are mysterious figures who are said to have a deep connection to nature and the supernatural. They are often feared and misunderstood by others, but they are also known to be powerful and wise.</i></font>",
+
+  "traitname-naturalist": "Naturalist",
+  "traitname-alchemist": "Alchemist",
+  "traitname-propagator": "Propagator",
+  "traitname-medic": "Medic",
+
+  "traitdesc-propagator": "Exclusive craftable <a href=\"handbooksearch:// seeds or flower seed or soil booster \">seed bags</a>",
+  "traitdesc-alchemist": "Exclusive craftable <a href=\"handbooksearch:// medicine or blasting powder \">medicines</a>",
+
+  "trait-naturalist": "<font color=\"#84FF84\">• Naturalist: Being one with nature affords its advantages. </font>",
+  "trait-alchemist": "<font color=\"#F5DA27\">• Alchemist: Experimentation has lead to an advantage in potion-making. </font>",
+  "trait-propagator": "<font color=\"#F5DA27\">• Propagator: The knowledge of botany has allowed you to get more from the world. </font>",
+  "trait-medic": "<font color=\"#84FF84\">• Medic: You know exactly when and where treatments are required. </font>",
+
+  "charattribute-forageDropRate-2": "Increased drop rates from foragables",
+  "charattribute-animalDetectionRange--0.8": "Animals will be less likely to detect you",
+  "charattribute-ats:healitemusetime--0.7": "Faster use time for healing items",
+  "charattribute-wildCropDropRate-2": "Increased drop rates from wild crops",
+  "charattribute-sacredlib:produceDropRate-10": "Increased drop rates from produce when harvesting crops",
+
+
+
+  //blacksmith class + traits
+  "characterclass-blacksmith": "Blacksmith",
+  "characterdesc-blacksmith": "<font color=\"#99c9f9\"><i>Blacksmiths are skilled in the art of forging metal, and are known for their ability to create powerful weapons and armor.</i></font>",
+
+  "traitname-blacksmith": "Blacksmith",
+  "traitname-mastercraftsman": "Master Craftsman",
+  "traitname-armourer": "Armorer",
+
+  "trait-blacksmith": "<font color=\"#84FF84\">• Blacksmith: Masters of metal, blacksmiths can work a forge with maximum efficiency </font>",
+  "trait-mastercraftsman": "<font color=\"#F5DA27\">• Master Craftsman: Master Craftsmen are able to create the finest weapons and armor </font>",
+  "trait-armourer": "<font color=\"#84FF84\">• Armorer: Armorers are able to create the finest armor </font>",
+
+  "traitdesc-mastercraftsman": "Exclusive craftable <a href=\"handbooksearch:// metal pot or serving pot \">metalwork items</a>",
+
+  "charattribute-ats:handsmithingspeed-2": "Faster smithing",
+  "charattribute-ats:bitrecoveryrate-2": "Gains metal bits from splitting",
+  "charattribute-ats:temperingpowerlossrate-0.1": "Less power lost when tempering",
+  "charattribute-ats:quenchshatterrate-0.01": "Items less likely to shatter when quenching",
+  "charattribute-ats:hammer-?-reduceDurabilityLoss-0.7": "Hammers last longer in your hands",
+  "charattribute-ats:hammer-?-meleeDamageMult-0.75": "Increased damage with hammers",
+  "charattribute-armorWalkSpeedAffectedness--0.5": "Armour doesn't slow you down as much",
+  "charattribute-armorDurabilityLoss--0.25": "You take care of your armour",
+  "charattribute-sacredlib:charcoalDropRate-2": "You get more yield from charcoal pits",
+
+
+
+  //artificer class + traits
+  "characterclass-artificer": "Artificer",
+  "characterdesc-artificer": "<font color=\"#99c9f9\"><i>Artificers are skilled in the art of crafting magical items, and are known for their ability to create powerful artifacts.</i></font>",
+
+  "traitname-engineer": "Engineer",
+  "traitname-tinkerer": "Tinkerer",
+  "traitname-pilferer": "Pilferer",
+  "traitname-technical": "Technical",
+
+  "trait-tinkerer": "<font color=\"#F5DA27\">• Tinkerer: Tinkerers enjoy creating machines.  </font>",
+  "trait-engineer": "<font color=\"#84FF84\">• Engineer: Engineers have an innate knowledge of mechanical equipment.  </font>",
+  "trait-pilferer": "<font color=\"#84FF84\">• Pilferer: Quick fingers mean more reward.  </font>",
+  "trait-technical": "<font color=\"#84FF84\">• Technical: Those of technical inclinations find an easier time repairing ancient machinery.  </font>",
+
+  "charattribute-rustyGearDropRate-2": "More rusty gears",
+  "charattribute-temporalGearTLRepairCost-1": "Cheaper to repair Translocators",
+  "charattribute-mechanicalsDamage-3": "More damage to mechanical enemies",
+
+
+
+  //miner class + traits
+  "characterclass-miner": "Miner",
+  "characterdesc-miner": "<font color=\"#99c9f9\"><i>Miners are known for their ability to extract valuable resources from the earth.</i></font>",
+
+  "traitname-stonespeaker": "Stonespeaker",
+  "trait-stonespeaker": "<font color=\"#84FF84\">• Stonespeaker: You extract more from the stone than any other </font>",
+  "traitname-caveexplorer": "Cave Explorer",
+  "trait-caveexplorer": "<font color=\"#84FF84\">• Cave Explorer: Cave Explorers spend most of their life underground and their bodies have adapted accordingly. </font>",
+  "traitname-detonator": "Detonator",
+  "trait-detonator": "<font color=\"#F5DA27\">• Detonator: Detonators are skilled in the art of explosives. </font>",
+
+  "traitdesc-detonator": "Exclusive craftable <a href=\"handbooksearch:// bomb-ore or bomb-stone \">explosives</a>",
+
+  "charattribute-miningSpeedMul-2.2": "Increased speed of mining",
+  "charattribute-sacredlib:oreDropRate-3": "Increased ore drops",
+  "charattribute-sacredlib:stoneDropRate-3": "Increased stone drops",
+  "charattribute-ats:pickaxe-?-reduceDurabilityLoss-0.7": "Pickaxes last longer in your hands",
+  "charattribute-ats:cavevisionstrength-1.2": "Natural night-vision when in caves",
+  "charattribute-ats:pickaxe-?-meleeDamageMult-0.75": "Increased damage with pickaxes",
+
+
+
+  //homesteader class + traits
+  "characterclass-homesteader": "Homesteader",
+  "characterdesc-homesteader": "<font color=\"#99c9f9\"><i>Homesteaders are skilled in the art of farming, and are known for their ability to grow crops and raise animals.</i></font>",
+
+  "traitname-earthsinger": "Earth Singer",
+  "traitname-rancher": "Rancher",
+
+  "trait-earthsinger": "<font color=\"#84FF84\">• Earth Singer: Your knowledge of the earth bodes well for your harvests. </font>",
+  "trait-rancher": "<font color=\"#84FF84\">• Rancher: Working intimately with animals benefits you as much as it hurts you.</font>",
+
+  "charattribute-sacredlib:produceDropRate-2.2": "Increased drop rates from produce when harvesting crops",
+  "charattribute-sacredlib:fruittreeDropRate-2.2": "Increased drop rates from fruit trees",
+  "charattribute-ats:hoe-?-reduceDurabilityLoss-0.7": "Hoes last longer in your hands",
+  "charattribute-ats:scythe-?-reduceDurabilityLoss-0.7": "Scythes last longer in your hands",
+  "charattribute-animalHarvestingTime--0.5": "Faster animal harvesting",
+  "charattribute-animalLootDropRate-0.5": "More drops from animals",
+
+
+
+  //huntsman class + traits
+  "characterclass-huntsman": "Huntsman",
+  "characterdesc-huntsman": "<font color=\"#99c9f9\"><i>Huntsmen are well-adapted to a life in the woods and fond of long-ranged weaponry.</i></font>",
+
+  "traitname-butcher": "Butcher",
+  "traitname-ranger": "Ranger",
+  "traitname-wildernessexplorer": "Wilderness Explorer",
+  "traitname-welladjusted": "Well-Adjusted",
+
+  "trait-butcher": "<font color=\"#84FF84\">• Butcher: Masters of animal anatomy.</font>",
+  "trait-ranger": "<font color=\"#84FF84\">• Ranger: Experts of tracking. </font>",
+  "trait-wildernessexplorer": "<font color=\"#F5DA27\">• Wilderness Explorer: Well-adapted to exploration </font>",
+  "trait-bowyer": "<font color=\"#F5DA27\">• Bowyer:  </font>",
+  "trait-welladjusted": "<font color=\"#84FF84\">• Well-Adjusted:  </font>",
+
+  "traitdesc-wildernessexplorer": "Exclusive craftable <a href=\"handbooksearch:// Huntsman's bag \">Huntsman's bag</a>",
+
+  "charattribute-animalHarvestingTime--1": "Even faster animal harvesting",
+  "charattribute-animalLootDropRate-1": "Even more drops from animals",
+  "charattribute-ats:bow-?-rangedDamageMult-0.75": "More damage when using a bow",
+  "charattribute-ats:bow-?-reduceDurabilityLoss-0.7": "Bows are more durable in your hands",
+  "charattribute-armorWalkSpeedAffectedness--0.25": "Armor doesn't slow you down as much",
+  "charattribute-armorDurabilityLoss--0.1": "You take care of your armor",
+
+
+
+  //guardsman class + traits
+  "characterclass-guardsman": "Guardsman",
+  "characterdesc-guardsman": "<font color=\"#99c9f9\"><i>Guardsmen are skilled in the art of combat, and are known for their ability to protect others.</i></font>",
+
+  "trait-merciless": "<font color=\"#F5DA27\">• Merciless: You are a ruthless combatant. </font>",
+  "traitname-armymedic": "Army Medic",
+  "trait-armymedic": "<font color=\"#84FF84\">• Army Medic: You are a trained combat medic. </font>",
+  "traitname-bulwark": "Bulwark",
+  "trait-bulwark": "<font color=\"#84FF84\">• Bulwark: You wear armour efficiently </font>",
+  "traitname-strongarmed": "Strong-Armed",
+  "trait-strongarmed": "<font color=\"#84FF84\">• Strong-Armed: Your strength has many facets. </font>",
+  "traitname-heavyhands": "Heavy Hands",
+  "trait-heavyhands": "<font color=\"#ff8484\">• Heavy Hands: You aren't cut out for delicate work. </font>",
+
+  "charattribute-ats:healitemusetime--0.3": "Faster use time for healing items",
+  "charattribute-armorWalkSpeedAffectedness--0.7": "Armour doesn't slow you down as much",
+  "charattribute-armorDurabilityLoss--0.5": "You take care of your armour",
+  "charattribute-sacredlib:oreDropRate-1": "Better ore drops",
+  "charattribute-miningSpeedMul-1": "Faster mining speed",
+  "charattribute-sacredlib:stoneDropRate-1": "Better stone drops",
+  "charattribute-maxhealthExtraPoints-3": "More health",
+  "charattribute-forageDropRate--0.15": "Recieve less when foraging",
+  "charattribute-wildCropDropRate--0.2": "Recieve less from wild crops",
+  "charattribute-vesselContentsDropRate-0.75": "You get a bit more from vessels",
+
+
+
+  //heartmaster class + traits
+  "characterclass-hearthmaster": "Hearthmaster",
+  "characterdesc-hearthmaster": "<font color=\"#99c9f9\"><i>Hearthmasters are skilled in the art of cooking, and are known for their ability to create delicious meals.</i></font>",
+
+  "traitname-culinary": "Culinary",
+  "trait-culinary": "<font color=\"#F5DA27\">• Culinary: You are a master of the culinary arts. </font>",
+  "traitdesc-culinary": "Exclusive craftable <a href=\"handbooksearch:// cooking pot  \">culinary items</a>",
+  "traitname-allumette": "Allumette",
+  "trait-allumette": "<font color=\"#84FF84\">• Allumette: You know your way around a knife </font>",
+
+  "charattribute-ats:knife-?-reduceDurabilityLoss-0.75": "you got mad knife skills bro",
+  "charattribute-ats:aculinaryartillery:cleaver-?-meleeDamageMult-1": "like fr you really know your way around a kitchen",
+  "charattribute-ats:knife-?-meleeDamageMult-1": "damn you're just showing off at this point",
+
+
+
+  //haberdasher class + traits
+  "characterclass-haberdasher": "Haberdasher",
+  "characterdesc-haberdasher": "<font color=\"#99c9f9\"><i>Haberdashers are skilled in the art of tailoring, and are known for their ability to create fashionable clothing.</i></font>",
+
+  "traitname-weaver": "Weaver",
+  "trait-weaver": "<font color=\"#84FF84\">• Weaver: You are a master of the weaving arts. </font>",
+  "traitdesc-weaver": "Exclusive craftable <a href=\"handbooksearch:// linen or flax twine \">weaving items</a>",
+
+
+
+
+
+  //zealot class + traits
+  "characterclass-zealot": "Zealot",
+  "characterdesc-zealot": "<font color=\"#99c9f9\"><i>A devoted cultist who follows strange rites and draws power from forbidden beliefs..</i></font>",
+
+  "traitname-lactoseenthusiast": "Lactose Enthusiast", 
+  "traitname-insane": "Insane",
+  "traitname-nudist": "Nudist",
+  "traitname-sacrificial": "Sacrificial",
+
+
+  "trait-lactoseenthusiast": "<font color=\"#F5DA27\">• Lactose Enthusiast: You have dedicated yourself to the art of milking creatures. </font>",
+  "trait-insane": "<font color=\"#84FF84\">• Insane: You are less affected than low sanity than others. </font>",
+  "trait-nudist": "<font color=\"#FF8484\">• Nudist: You are not fond of armour. </font>",
+  "trait-sacrificial": "<font color=\"#84FF84\">• Sacrificial: You take care in preparation for rituals. </font>",
+
+  "traitdesc-lactoseenthusiast": "Exclusive craftable <a href=\"handbooksearch:// milking bucket \">milking bucket</a>",
+
+  "charattribute-armorWalkSpeedAffectedness-1": "Armor slows you down more than others",
+  "charattribute-armorDurabilityLoss-4": "Armor loses durability faster than others",
+  "charattribute-ats:temporalstabilitydamagereceived--0.8": "You are less affected by low temporal stability than others",
+  "charattribute-animalHarvestingTime-0.5": "You're more careful when harvesting animals,",
+  "charattribute-animalLootDropRate-1.5": "but you get better results"
+
 }
